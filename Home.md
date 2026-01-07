@@ -211,7 +211,7 @@ Halo is planned as a **subscription model**, aligned to competitor pricing and t
 
 ---
 
-## 6. Wettbewerbsanalyse (Competitor Analysis) (Augustin)
+## 6. Wettbewerbsanalyse 🧭 (Competitor Analysis) (Augustin) 
 *(Author: Augustin Cerfreda)*
 
 To position Halo within the existing safety app landscape, we compare key competitors using a two-dimensional framework. The analysis focuses on (1) how **proactive vs. reactive** a solution is and (2) how **manual vs. automatic** its safety mechanism works in real life.
