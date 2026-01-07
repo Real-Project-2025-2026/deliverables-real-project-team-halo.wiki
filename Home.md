@@ -447,6 +447,9 @@ This makes the core market gap visible: many tools are either **reactive** (help
 
 ### 6.1 Framework (How we compare competitors)
 
+<img width="1173" height="624" alt="Bildschirmfoto 2026-01-07 um 17 59 20" src="https://github.com/user-attachments/assets/683583fc-f81c-43cf-b22e-1a073956deb8" />
+
+
 The competitor matrix uses two axes:
 
 **Reactive → Proactive (horizontal)**
@@ -926,8 +929,8 @@ The architecture supports concurrent active trips, multiple guardian relationshi
 
 ## 9. Solution Validation 📍
 
-> **Purpose of this chapter:**  
-> To validate (1) the underlying problem and (2) whether Halo’s concept meaningfully addresses real user behavior and existing safety practices.
+> **Quick overview:**  
+> This chapter validates (1) the *problem* (perceived insecurity) and (2) whether Halo’s *solution logic* matches real user behavior and existing market signals.
 
 ---
 
@@ -938,6 +941,13 @@ first, the validation of the underlying problem through qualitative insights, an
 
 Given the academic scope of the project, validation does not aim to prove market success or long-term adoption. Instead, it focuses on evaluating whether the core idea of Halo aligns with real user behavior, existing safety practices, and established solutions in the market.
 
+**Validation focus (what we validated):**
+
+| Validation Pillar | What it checks | Why it matters |
+|---|---|---|
+| Problem validation | Are feelings of insecurity real, frequent, and behavior-changing? | Confirms relevance of the problem |
+| Solution fit | Does Halo address the way people actually cope today? | Confirms conceptual fit before scaling |
+
 ---
 
 ### 9.2 Reference to Existing Safety Solutions
@@ -946,6 +956,11 @@ The relevance of digital safety solutions is already demonstrated by the widespr
 
 These existing solutions validate the fundamental assumption that digital safety support and tracking-based mechanisms are accepted and trusted by users. Halo builds on this validated foundation and extends it by combining multiple safety functions into a single, configurable application.
 
+**What existing solutions validate:**
+- users accept **location-based safety support**
+- users are willing to involve **trusted contacts**
+- tracking/monitoring features are seen as legitimate in a safety context
+
 ---
 
 ### 9.3 Behavioral Validation through User Insights
@@ -953,6 +968,14 @@ These existing solutions validate the fundamental assumption that digital safety
 As identified during the problem validation, a very common coping behavior among participants was calling someone while walking home in order to feel less alone and to ensure that someone would be aware if something happened. Importantly, participants explicitly stated that this behavior is not driven by the expectation of immediate intervention, but by reassurance and the knowledge that another person is informed.
 
 This behavior directly supports Halo’s core concept. The app replicates and systematizes this reassurance mechanism by ensuring that selected guardians are informed automatically if a user does not respond to a safety check-in. In doing so, Halo transfers an existing and validated human behavior into a scalable digital solution.
+
+**Observed coping behavior → Halo translation**
+
+| What users do today | Why they do it | What Halo does |
+|---|---|---|
+| Call someone while walking home | Reassurance and “someone is aware” | Automated check-ins + guardian gets informed if no response |
+| Keep contact “in the loop” | Reduced feeling of being alone | Systematized presence through monitoring logic |
+| Seek emotional safety (not only emergency help) | Fear often arises *before* concrete danger | Proactive support instead of purely reactive tools |
 
 ---
 
@@ -964,6 +987,12 @@ Feedback was generally positive and focused on the feeling of reassurance create
 
 This feedback indicates that Halo successfully addresses the need for emotional reassurance and perceived control, even without requiring continuous manual interaction.
 
+**Prototype feedback themes:**
+- reassurance is the main benefit
+- “someone is informed” creates a sense of control
+- automated logic feels supportive rather than intrusive
+- not identical to a live phone call, but still meaningful
+
 ---
 
 ### 9.5 Validation Outcome
@@ -973,6 +1002,12 @@ Overall, the validation indicates that Halo addresses a relevant gap between exi
 The existence and widespread adoption of established safety applications such as Life360 further supports the underlying assumption that users are willing to rely on digital safety services and to involve trusted contacts through location sharing and monitoring features. The success of these solutions suggests a general acceptance of safety-related applications as part of everyday life.
 
 Halo builds on this validated foundation by offering a more flexible and proactive approach. By combining multiple safety mechanisms into one configurable system and shifting responsibility from manual activation to automated support, the solution aligns closely with existing user behavior while extending current offerings.
+
+**Summary of what was validated:**
+- the problem is real and behavior-changing (perception gap)
+- users already use reassurance strategies (calling someone)
+- Halo digitizes this behavior in a scalable way (check-ins + guardian escalation)
+- market signals confirm acceptance of safety apps (e.g., Life360)
 
 In summary, the validation supports the relevance and conceptual fit of the Halo solution. While further testing is required to evaluate long-term usage patterns, the current findings justify continued development and structured beta testing.  
 
