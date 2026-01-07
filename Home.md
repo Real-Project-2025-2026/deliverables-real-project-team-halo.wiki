@@ -65,15 +65,27 @@ Finally, the relevance of urban safety perception is closely linked to social eq
 
 ### 3.3. 👥 Who Is Affected by the Problem
 
-> While urban safety concerns can affect all city residents, the impact is unevenly distributed across different social groups. The slides clearly identify women, particularly young women, as one of the most affected groups. Many women report heightened awareness of potential danger in public spaces and frequently adapt their behavior to minimize perceived risks. This includes changing routes, avoiding certain times of day, or limiting independence in urban mobility.  
->  
-> Students represent another highly affected group. They often live in shared or temporary housing, rely heavily on public transportation, and maintain active social lives that extend into the evening or nighttime. Being away from familiar support systems increases feelings of vulnerability. For students new to a city, unfamiliar surroundings further intensify insecurity. The combination of independence and limited experience makes this group particularly sensitive to safety concerns.  
->  
-> Young professionals in urban areas are also significantly impacted. Long working hours, commuting during off-peak times, and frequent movement across the city expose them to situations where they may feel unsafe. Despite being technologically skilled and economically active, they often lack tools that provide emotional reassurance and continuous support. This highlights that insecurity is not linked to a lack of competence but to environmental and situational factors.  
->  
-> Beyond individuals, institutions such as universities, employers, and urban communities are indirectly affected. Persistent safety concerns can influence decisions about where people choose to study, work, or live. Cities that are perceived as unsafe may lose attractiveness, even if crime statistics suggest otherwise. This demonstrates that perception plays a crucial role in shaping urban reputation and development.  
->  
-> In conclusion, the problem affects individuals, social groups, and institutions alike. It restricts freedom, influences behavior, and shapes how urban life is experienced. Addressing perceived insecurity is therefore essential not only for personal well-being but also for maintaining inclusive, dynamic, and livable cities.
+> **Key takeaway:** The impact is not equal—**women and young people** are disproportionately affected, and institutions feel the secondary effects.
+
+---
+
+While urban safety concerns can affect all city residents, the impact is unevenly distributed across different social groups. The slides clearly identify women, particularly young women, as one of the most affected groups. Many women report heightened awareness of potential danger in public spaces and frequently adapt their behavior to minimize perceived risks. This includes changing routes, avoiding certain times of day, or limiting independence in urban mobility.
+
+---
+
+Students represent another highly affected group. They often live in shared or temporary housing, rely heavily on public transportation, and maintain active social lives that extend into the evening or nighttime. Being away from familiar support systems increases feelings of vulnerability. For students new to a city, unfamiliar surroundings further intensify insecurity. The combination of independence and limited experience makes this group particularly sensitive to safety concerns.
+
+---
+
+Young professionals in urban areas are also significantly impacted. Long working hours, commuting during off-peak times, and frequent movement across the city expose them to situations where they may feel unsafe. Despite being technologically skilled and economically active, they often lack tools that provide emotional reassurance and continuous support. This highlights that insecurity is not linked to a lack of competence but to environmental and situational factors.
+
+---
+
+Beyond individuals, institutions such as universities, employers, and urban communities are indirectly affected. Persistent safety concerns can influence decisions about where people choose to study, work, or live. Cities that are perceived as unsafe may lose attractiveness, even if crime statistics suggest otherwise. This demonstrates that perception plays a crucial role in shaping urban reputation and development.
+
+---
+
+In conclusion, the problem affects individuals, social groups, and institutions alike. It restricts freedom, influences behavior, and shapes how urban life is experienced. Addressing perceived insecurity is therefore essential not only for personal well-being but also for maintaining inclusive, dynamic, and livable cities.
 
 
 ## 4. Methodik & Datenerhebung (Methodology and Data Collection) (Florian)
