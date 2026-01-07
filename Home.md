@@ -213,7 +213,7 @@ Halo is planned as a **subscription model**, aligned to competitor pricing and t
 - Vergleich: Stärken & Schwächen  
 - Abgrenzung eurer Lösung  
 
-# 7. Solution Development
+# 7. Solution Development (Karim)
 
 ## 7.1 Introduction and Methodological Approach
 
