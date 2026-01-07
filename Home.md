@@ -10,30 +10,101 @@
 - *(max. 1 Seite)*
 
 ## 2. Introduction 📌 (Florian)
-### 2.1 Background and Context  
-Urban environments are commonly associated with opportunity, mobility, and social interaction. At the same time, they are often linked to feelings of insecurity, particularly in everyday situations such as commuting, using public transportation, or moving through public spaces alone. While many cities are objectively considered safe based on crime statistics, infrastructure, and law enforcement presence, subjective perceptions of safety often diverge from these assessments.
+### 2.1 Background and Context
 
-This discrepancy between objective safety and perceived insecurity represents a growing challenge for modern urban societies. Feelings of insecurity influence individual behavior, restrict freedom of movement, and shape how people interact with public spaces. In particular, women and young people are disproportionately affected and frequently adapt their daily routines to minimize perceived risks.
+**Urban life has two sides:**
+- **Opportunity & mobility:** cities enable education, work, social life, and independence.  
+- **Insecurity in daily routines:** many everyday situations still feel unsafe, especially when being alone.
+
+**Typical situations where insecurity occurs:**
+- commuting in the evening or early morning  
+- using public transportation  
+- walking alone through public spaces  
+- moving through unfamiliar or poorly lit areas  
+
+**Key tension (core problem context):**
+- Cities can be **objectively safe** (crime statistics, infrastructure, police presence),  
+  **but** people can still **feel unsafe** in real everyday situations.
+
+**Why this matters:**
+- Perceived insecurity changes behavior and restricts everyday freedom.  
+- People adapt routines to reduce risk, for example:
+  - avoiding certain streets or parks  
+  - not going out alone at night  
+  - choosing longer “safer” routes  
+  - relying on friends/family for accompaniment  
+
+**Who is especially affected:**
+- women and young people are disproportionately impacted and often adjust their daily routines to minimize perceived risks.
 
 ---
 
-### 2.2 Limitations of Existing Safety Solutions  
-A wide range of digital safety applications already exists, offering features such as emergency buttons, location sharing, or manual alerts to trusted contacts. However, these solutions are often fragmented and require users to actively initiate help in stressful or uncertain situations.
+### 2.2 Limitations of Existing Safety Solutions
 
-Most existing safety apps are reactive in nature. They rely on manual activation at the moment a user already feels threatened or overwhelmed. In practice, this creates a critical limitation: users must recognize a risky situation, decide to seek help, and actively trigger the system. In moments of fear, distraction, or uncertainty, this manual intervention can become a significant barrier.
+A wide range of digital safety applications already exists, offering features such as:
+- emergency buttons  
+- location sharing  
+- manual alerts to trusted contacts  
 
-As a result, many users remain unprotected in the moments before a situation escalates, even though technical safety tools are available.
+However, these solutions are often **fragmented** and require users to **actively initiate help** in stressful or uncertain situations.
+
+**Core limitation: “Manual activation in the worst moment.”**
+Most existing safety apps are **reactive**:
+- they only work once the user already feels threatened or overwhelmed  
+- the user must **recognize** the risk, **decide** to seek help, and **trigger** the system  
+
+In practice, this is a critical barrier because in moments of:
+- fear  
+- distraction  
+- uncertainty  
+manual intervention can become difficult or unrealistic.
+
+**Resulting gap:**
+Even though safety tools exist, users can remain **unprotected in the moments before a situation escalates** — exactly when reassurance and support would matter most.
 
 ---
 
-### 2.3 Project Objective and Solution Approach  
-The objective of this project is to explore how existing digital safety mechanisms can be combined into a single, user-centered solution that emphasizes proactive support and personal control.
+### 2.3 Project Objective and Solution Approach
 
-The core idea behind Halo is to consolidate multiple safety functions into one configurable mobile application. Users can decide individually which safety options they want to activate based on their personal routines and risk perception. This modular approach allows Halo to adapt to different situations rather than enforcing a one-size-fits-all solution.
+**Project objective:**  
+Explore how existing digital safety mechanisms can be combined into a **single, user-centered solution** that emphasizes:
+- **proactive support**
+- **personal control**
 
-A key focus of the solution is proactive check-in functionality. Halo sends automated push notifications during predefined situations. If the user does not respond within a set timeframe, the system automatically informs a designated guardian. This shifts the responsibility from actively seeking help to passive confirmation of safety, reducing cognitive and emotional burden in stressful moments.
+**Halo’s solution approach (one app, configurable by the user):**
+Halo consolidates multiple safety functions into **one configurable mobile application**.
+Users decide individually which safety options they want to activate, based on:
+- their routines  
+- their personal risk perception  
+- the situation they are in  
 
-Manual emergency features remain available, ensuring that users can still actively request help when needed. By combining proactive automation with optional manual control, Halo aims to bridge the gap between existing safety tools and real-life user needs.
+This modular approach allows Halo to adapt to different contexts rather than applying a one-size-fits-all safety model.
+
+---
+
+#### Key feature focus: Proactive check-ins (automation)
+
+**How it works:**
+1. The user defines situations where check-ins should happen (e.g., walking home at night).  
+2. Halo sends **automated push notifications** during these predefined situations.  
+3. If the user does **not respond within a set timeframe**, Halo automatically informs a **designated guardian**.
+
+**What this changes:**
+- Traditional apps: user must actively request help.  
+- Halo: user only confirms they are safe — and escalation happens automatically if they don’t respond.
+
+**Benefit:**
+This reduces cognitive and emotional burden in stressful situations, because the user does not need to take complex actions under pressure.
+
+---
+
+#### Manual control remains available
+
+Halo still includes manual emergency features:
+- users can actively request help whenever needed  
+
+**In short:**  
+By combining **proactive automation** with **optional manual control**, Halo aims to bridge the gap between existing safety tools and real-life user needs.
 
 ## 3. Problem Definition & Analysis (Lennard Kempa)
 ### 3.1. 📌 Description of the Central Problem
