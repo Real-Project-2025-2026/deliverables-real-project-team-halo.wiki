@@ -342,7 +342,7 @@ Halo is designed for **women aged 15–50 living in urban areas in Germany** who
 
 ### 5.2 📈 Market Size (TAM–SAM–SOM)
 
-<img width="947" height="522" alt="Bildschirmfoto 2026-01-07 um 16 03 49" src="https://github.com/user-attachments/assets/54e65f53-582f-4471-9789-80195da18cec" />
+<img width="960" height="540" alt="Bildschirmfoto 2026-01-07 um 16 03 49" src="https://github.com/user-attachments/assets/54e65f53-582f-4471-9789-80195da18cec" />
 
 
 We used the **TAM–SAM–SOM framework** to structure our market sizing.  
@@ -447,7 +447,7 @@ This makes the core market gap visible: many tools are either **reactive** (help
 
 ### 6.1 Framework (How we compare competitors)
 
-<img width="1173" height="624" alt="Bildschirmfoto 2026-01-07 um 17 59 20" src="https://github.com/user-attachments/assets/683583fc-f81c-43cf-b22e-1a073956deb8" />
+<img width="1024" height="576" alt="Bildschirmfoto 2026-01-07 um 17 59 20" src="https://github.com/user-attachments/assets/683583fc-f81c-43cf-b22e-1a073956deb8" />
 
 
 The competitor matrix uses two axes:
