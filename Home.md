@@ -279,10 +279,39 @@ Operational and support costs include customer service, internal coordination, a
 - Wirtschaftlichkeit  
 
 ## 12. Team (Yannick)
-- Teammitglieder  
-- Rollen und Verantwortlichkeiten  
-- Kompetenzen  
+### Meet the Founding Team 👥
 
+Halo is built by a multidisciplinary team combining technical expertise, business thinking, and user-centered design. Each team member brings a clear focus area while working closely together on the overall product vision.
+
+---
+
+### Florian Pirkl — Finance & Business 💼  
+Florian is responsible for financial planning, business model development, and monetization strategy. His focus lies on pricing logic, revenue streams, cost structures, and long-term scalability of the business model.
+
+---
+
+### Lennard Kempa — Operations & Growth 📈  
+Lennard leads operations and growth-related topics. He focuses on go-to-market strategies, user acquisition concepts, partnerships, and the operational scaling of Halo during the early and growth phases.
+
+---
+
+### Karim El Bidani — App Developer 👨‍💻  
+Karim is the main developer of the Halo app. He is responsible for the technical architecture, core feature implementation, and ensuring that the app is reliable, secure, and scalable.
+
+---
+
+### Yannick Fuchs — UX & Strategy 🎨  
+Yannick is responsible for user experience, product strategy, and the overall product vision. He focuses on translating user needs into intuitive features and shaping Halo’s long-term roadmap and positioning.
+
+---
+
+### Augustin Cerfreda — Market & Competitor Research 🔍  
+Augustin is responsible for market analysis and competitor research. He evaluates existing solutions, identifies market gaps, and supports the strategic differentiation of Halo within the safety app landscape.
+
+---
+
+**Team Strength:**  
+By combining technology, business, design, and market research, the team is able to develop a user-focused product with a clear business perspective and strong market positioning.
 ## 13. Fazit & Reflexion (Reflection)
 - Zusammenfassung der Ergebnisse  
 - Lernerfahrungen  
