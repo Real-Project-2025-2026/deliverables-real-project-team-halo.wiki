@@ -211,9 +211,83 @@ Halo is planned as a **subscription model**, aligned to competitor pricing and t
 ---
 
 ## 6. Wettbewerbsanalyse (Competitor Analysis) (Augustin)
-- Hauptkonkurrenten  
-- Vergleich: Stärken & Schwächen  
-- Abgrenzung eurer Lösung  
+*(Author: Augustin Cerfreda)*
+
+To position Halo within the existing safety app landscape, we compare key competitors using a two-dimensional framework. The analysis focuses on (1) how **proactive vs. reactive** a solution is and (2) how **manual vs. automatic** its safety mechanism works in real life.
+
+This makes the core market gap visible: many tools are either **reactive** (help only after a user triggers something) or **manual** (require continuous user attention). Halo targets the space where safety support is both **proactive** and **automatic**.
+
+---
+
+### 6.1 Framework (How we compare competitors)
+
+The competitor matrix uses two axes:
+
+**Reactive → Proactive (horizontal)**
+- **Reactive:** the app becomes relevant mainly *after* the user triggers an action or an incident occurs.  
+- **Proactive:** the app supports the user *before or during* potentially unsafe situations.
+
+**Manual → Automatic (vertical)**
+- **Manual:** safety features must be actively started/triggered by the user.  
+- **Automatic:** safety mechanisms run in the background with minimal user effort.
+
+---
+
+### 6.2 Competitors in our matrix (and why they are placed there)
+
+#### Noonlight  
+**Position in matrix:** more *automatic* than most, still mainly *reactive*  
+Noonlight is strong in emergency escalation and fast response. However, the underlying logic is still primarily incident-driven (reactive): it is designed to act once risk is detected/declared, rather than continuously preventing or reassuring in everyday urban situations.
+
+#### bSafe  
+**Position in matrix:** *manual* and mostly *reactive*  
+bSafe offers classic safety functions such as alerts, location sharing, and emergency triggers. Its effectiveness depends on the user actively using the app in the moment, which places it in the manual/reactive area.
+
+#### Apple Check-In  
+**Position in matrix:** *manual* and mostly *reactive*  
+Apple Check-In is a useful “did you arrive?” feature in the Apple ecosystem, but it is event-based and requires users to start a check-in. It is not designed as a dedicated urban safety product and provides limited proactive support.
+
+#### SafeNow  
+**Position in matrix:** *manual* and *reactive*  
+SafeNow is centered around a panic-button style interaction. The system provides value once the user triggers it, but it does not reduce the need for manual activation in everyday situations.
+
+#### KommGutHeim  
+**Position in matrix:** *proactive* intent, still *manual* execution  
+KommGutHeim supports the idea of getting home safely by sharing a route/arrival expectation. While the purpose is proactive, it typically relies on manual setup and repeated user interaction, which limits “always-on” safety support.
+
+#### Life360  
+**Position in matrix:** more *proactive* than reactive, partially *automatic*  
+Life360 is primarily a location-sharing/family coordination app. It can feel proactive because it increases transparency and awareness, but its core value is tracking rather than personalized urban safety prevention. It is not optimized for emotional reassurance or automatic safety escalation based on missing check-ins.
+
+---
+
+### 6.3 Halo positioning (why we are top-right)
+
+**Halo is positioned as proactive and automatic.**  
+Our differentiation is that users do not need to actively trigger help in stressful moments. Halo focuses on the gap between objective city safety and subjective feelings of insecurity by providing continuous, low-effort support.
+
+Key elements behind our positioning:
+- **Automatic escalation logic:** the system escalates if the user does not check in within the selected interval.
+- **Proactive reassurance:** users feel accompanied on everyday routes (e.g., walking home at night), not only during emergencies.
+- **Low user effort:** instead of requiring a panic-button action, the default behavior is “safe unless something goes wrong.”
+
+---
+
+### 6.4 Competitive advantage summary
+
+| Dimension | Typical safety apps | Halo |
+|---|---|---|
+| User effort | High (manual triggering) | Low (automatic logic) |
+| Main mode | Reactive emergency response | Proactive prevention & reassurance |
+| Trigger moment | After/during incident | Before incident via monitoring/check-ins |
+| Everyday usability | Limited | High |
+| Emotional reassurance | Often not addressed | Core product benefit |
+
+---
+
+### 6.5 Conclusion
+
+The competitor landscape shows many reactive and manual tools, plus a few general-purpose tracking solutions. Halo targets the under-served segment where safety support is **automatic and proactive**, reducing user effort and increasing real-world usefulness in everyday urban situations.  
 
 # 7. Solution Development (Karim)
 
