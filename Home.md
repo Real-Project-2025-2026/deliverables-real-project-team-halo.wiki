@@ -324,7 +324,7 @@ This section explains **who Halo is built for**, **how big the opportunity is**,
 
 ---
 
-### 5.1 🎯 Target Market (Who we serve)
+### 5.1 Target Market (Who we serve)
 
 Halo is designed for **women aged 15–50 living in urban areas in Germany** who **regularly feel unsafe in public spaces** (especially when walking alone, commuting at night, or going home after events).
 
@@ -339,7 +339,7 @@ Halo is designed for **women aged 15–50 living in urban areas in Germany** who
 
 ---
 
-### 5.2 📈 Market Size (TAM–SAM–SOM)
+### 5.2 Market Size (TAM–SAM–SOM)
 
 <img width="960" height="540" alt="Bildschirmfoto 2026-01-07 um 16 03 49" src="https://github.com/user-attachments/assets/54e65f53-582f-4471-9789-80195da18cec" />
 
@@ -404,7 +404,7 @@ Students & young urban women in major German cities (reachable early target grou
 
 ---
 
-### 5.3 💸 Pricing & Revenue Assumptions (How the € values are derived)
+### 5.3 Pricing & Revenue Assumptions (How the € values are derived)
 
 Halo is planned as a **subscription model**, aligned to competitor pricing and typical app monetization patterns.
 
@@ -426,7 +426,7 @@ Halo is planned as a **subscription model**, aligned to competitor pricing and t
 
 ---
 
-### 5.4 🧠 Key Takeaways
+### 5.4 Key Takeaways
 
 📌 **Large addressable problem space** in Germany with a clearly defined demographic.  
 📌 **Strong digital reachability** (smartphone usage + app behavior).  
