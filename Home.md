@@ -342,6 +342,9 @@ Halo is designed for **women aged 15–50 living in urban areas in Germany** who
 
 ### 5.2 📈 Market Size (TAM–SAM–SOM)
 
+<img width="947" height="522" alt="Bildschirmfoto 2026-01-07 um 16 03 49" src="https://github.com/user-attachments/assets/54e65f53-582f-4471-9789-80195da18cec" />
+
+
 We used the **TAM–SAM–SOM framework** to structure our market sizing.  
 Important: TAM–SAM–SOM is not about “when we make money”, but about **how big the market is and what portion we can realistically target**—especially in the early phase.
 
