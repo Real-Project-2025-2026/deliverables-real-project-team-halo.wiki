@@ -111,7 +111,7 @@ Halo is designed for **women aged 15–50 living in urban areas in Germany** who
 - ✅ **Strong willingness to adopt:** safety-related apps already show traction internationally
 
 **Core persona (short):**  
-👩‍🎓 *Student / young professional (15–50), urban, often traveling alone, wants a safety solution that works without constant manual actions.*
+ *Student / young professional (15–50), urban, often traveling alone, wants a safety solution that works without constant manual actions.*
 
 ---
 
@@ -135,8 +135,8 @@ Women aged **15–50**, living in **urban areas**, with **regular feelings of in
 ➡️ Results in **~8.0M women** as a realistic *addressable* safety-relevant market
 
 **TAM estimate:**  
-👥 **~8.0 million potential users**  
-💶 **~€23M / year** (high-level revenue opportunity estimate shown in the slide)
+ **~8.0 million potential users**  
+ **~€23M / year** (high-level revenue opportunity estimate shown in the slide)
 
 ---
 
@@ -153,8 +153,8 @@ From TAM, we narrow down to users who are **highly reachable digitally** and **l
 ➡️ conservative reduction from **~8.0M → ~6.1–6.5M**
 
 **SAM estimate:**  
-👥 **~6.1–6.5 million users**  
-💶 **~€18.5M / year** (as shown on the Market Opportunity slide)
+ **~6.1–6.5 million users**  
+ **~€18.5M / year** (as shown on the Market Opportunity slide)
 
 ---
 
@@ -166,14 +166,14 @@ Students & young urban women in major German cities (reachable early target grou
 
 **Logic:**  
 - We focus on the segment where we can build fast traction:  
-  🎓 universities, campuses, urban hotspots, student communities  
+   universities, campuses, urban hotspots, student communities  
 - Reachable early target: **~3.1M** *(Destatis-based reachable cluster as used in our slide assumptions)*  
 - Realistic **early adoption** in the first phase: **~5–10%** *(benchmark-based assumption)*  
 ➡️ **~155,000–310,000** early users
 
 **SOM estimate:**  
-👥 **~155k–310k users**  
-💶 **~€0.8M–€1.8M / year** (using our pricing + typical conversion assumptions)
+ **~155k–310k users**  
+ **~€0.8M–€1.8M / year** (using our pricing + typical conversion assumptions)
 
 ---
 
@@ -182,9 +182,9 @@ Students & young urban women in major German cities (reachable early target grou
 Halo is planned as a **subscription model**, aligned to competitor pricing and typical app monetization patterns.
 
 **Planned pricing**
-- 💳 **€4.99 / month**
-- 💳 **€49.99 / year** *(annual discount, encourages retention and upfront cashflow)*  
-- 👨‍👩‍👧 Family plan *(planned for later stages; see roadmap)*
+-  **€4.99 / month**
+-  **€49.99 / year** *(annual discount, encourages retention and upfront cashflow)*  
+-  Family plans
 
 **Benchmark anchor**
 - Competitors like **Life360** price subscriptions around the same range, e.g. **~€5.99/month** (reference point used in our pricing decision).
@@ -195,7 +195,7 @@ Halo is planned as a **subscription model**, aligned to competitor pricing and t
   - **5–10% adoption** from reachable early segment *(SOM step)*  
   - then **~5% paid conversion** into subscription customers *(revenue step)*
 
-✅ This keeps the estimate realistic and defensible as an investor-style assumption.
+ This keeps the estimate realistic and defensible as an investor-style assumption.
 
 ---
 
@@ -709,33 +709,33 @@ Operational and support costs include customer service, internal coordination, a
 - Wirtschaftlichkeit  
 
 ## 12. Team (Yannik)
-### Meet the Founding Team 👥
+### Meet the Founding Team 
 
 Halo is built by a multidisciplinary team combining technical expertise, business thinking, and user-centered design. Each team member brings a clear focus area while working closely together on the overall product vision.
 
 ---
 
-### Florian Pirkl — Finance & Business 💼  
+### Florian Pirkl — Finance & Business  
 Florian is responsible for financial planning, business model development, and monetization strategy. His focus lies on pricing logic, revenue streams, cost structures, and long-term scalability of the business model.
 
 ---
 
-### Lennard Kempa — Operations & Growth 📈  
+### Lennard Kempa — Operations & Growth   
 Lennard leads operations and growth-related topics. He focuses on go-to-market strategies, user acquisition concepts, partnerships, and the operational scaling of Halo during the early and growth phases.
 
 ---
 
-### Karim El Bidani — App Developer 👨‍💻  
+### Karim El Bidani — App Developer   
 Karim is the main developer of the Halo app. He is responsible for the technical architecture, core feature implementation, and ensuring that the app is reliable, secure, and scalable.
 
 ---
 
-### Yannik Fuchs — UX & Strategy 🎨  
+### Yannik Fuchs — UX & Strategy   
 Yannick is responsible for user experience, product strategy, and the overall product vision. He focuses on translating user needs into intuitive features and shaping Halo’s long-term roadmap and positioning.
 
 ---
 
-### Augustin Cerfreda — Market & Competitor Research 🔍  
+### Augustin Cerfreda — Market & Competitor Research   
 Augustin is responsible for market analysis and competitor research. He evaluates existing solutions, identifies market gaps, and supports the strategic differentiation of Halo within the safety app landscape.
 
 ---
