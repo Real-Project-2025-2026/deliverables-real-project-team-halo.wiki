@@ -1152,8 +1152,11 @@ Overall, the financial plan illustrates that Halo follows a **scalable and subsc
 
 The P&L model supports the viability of the concept and provides a transparent framework for further financial refinement during future development stages.
 
-## 12. Team (Yannik)
+## 12. Team 👥 (Yannik)
 ### Meet the Founding Team 
+
+<img width="1198" height="622" alt="Bildschirmfoto 2026-01-07 um 18 10 06" src="https://github.com/user-attachments/assets/aab09304-10ff-49e1-b9e8-af379898e9eb" />
+
 
 Halo is built by a multidisciplinary team combining technical expertise, business thinking, and user-centered design. Each team member brings a clear focus area while working closely together on the overall product vision.
 
