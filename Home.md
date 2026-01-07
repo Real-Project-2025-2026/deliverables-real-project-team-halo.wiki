@@ -1,5 +1,6 @@
 # Final Report: Halo
-<img width="1200" height="675" alt="Title Slide-2" src="https://github.com/user-attachments/assets/86db8108-bf0c-4ed1-af99-8cfedc3fb609" />
+<img width="960" height="540" alt="Title Slide-3" src="https://github.com/user-attachments/assets/678b04e8-b187-4282-9df9-5aa197cdb50b" />
+
 
 
 ## 1. Executive Summary (Florian)
