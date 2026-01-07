@@ -1155,7 +1155,7 @@ The P&L model supports the viability of the concept and provides a transparent f
 ## 12. Team 👥 (Yannik)
 ### Meet the Founding Team 
 
-<img width="1198" height="622" alt="Bildschirmfoto 2026-01-07 um 18 10 06" src="https://github.com/user-attachments/assets/aab09304-10ff-49e1-b9e8-af379898e9eb" />
+<img width="960" height="540" alt="Bildschirmfoto 2026-01-07 um 18 10 06" src="https://github.com/user-attachments/assets/aab09304-10ff-49e1-b9e8-af379898e9eb" />
 
 
 Halo is built by a multidisciplinary team combining technical expertise, business thinking, and user-centered design. Each team member brings a clear focus area while working closely together on the overall product vision.
