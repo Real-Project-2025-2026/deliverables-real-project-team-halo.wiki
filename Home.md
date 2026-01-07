@@ -95,7 +95,7 @@ In conclusion, the problem affects individuals, social groups, and institutions 
 - Begründung der Methodenwahl  
 
 ## 5. 📊 Market Analysis  
-*(Owner: Yannick)*
+*(Owner: Yannik)*
 
 This section explains **who Halo is built for**, **how big the opportunity is**, and **how we derived our market numbers** using a transparent TAM–SAM–SOM approach.
 
@@ -200,7 +200,7 @@ Halo is planned as a **subscription model**, aligned to competitor pricing and t
 
 ---
 
-### 5.4 🧠 Key Takeaways (Investor-style summary)
+### 5.4 🧠 Key Takeaways
 
 📌 **Large addressable problem space** in Germany with a clearly defined demographic.  
 📌 **Strong digital reachability** (smartphone usage + app behavior).  
