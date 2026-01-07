@@ -8,10 +8,31 @@
 - Problem, Lösung, Markt, Ergebnis  
 - *(max. 1 Seite)*
 
-## 2. Einleitung (Introduction) (Florian)
-- Hintergrund des Projekts  
-- Ziel der Arbeit  
-- Aufbau des Reports  
+## 2. Introduction 📌 (Florian)
+### 2.1 Background and Context  
+Urban environments are commonly associated with opportunity, mobility, and social interaction. At the same time, they are often linked to feelings of insecurity, particularly in everyday situations such as commuting, using public transportation, or moving through public spaces alone. While many cities are objectively considered safe based on crime statistics, infrastructure, and law enforcement presence, subjective perceptions of safety often diverge from these assessments.
+
+This discrepancy between objective safety and perceived insecurity represents a growing challenge for modern urban societies. Feelings of insecurity influence individual behavior, restrict freedom of movement, and shape how people interact with public spaces. In particular, women and young people are disproportionately affected and frequently adapt their daily routines to minimize perceived risks.
+
+---
+
+### 2.2 Limitations of Existing Safety Solutions  
+A wide range of digital safety applications already exists, offering features such as emergency buttons, location sharing, or manual alerts to trusted contacts. However, these solutions are often fragmented and require users to actively initiate help in stressful or uncertain situations.
+
+Most existing safety apps are reactive in nature. They rely on manual activation at the moment a user already feels threatened or overwhelmed. In practice, this creates a critical limitation: users must recognize a risky situation, decide to seek help, and actively trigger the system. In moments of fear, distraction, or uncertainty, this manual intervention can become a significant barrier.
+
+As a result, many users remain unprotected in the moments before a situation escalates, even though technical safety tools are available.
+
+---
+
+### 2.3 Project Objective and Solution Approach  
+The objective of this project is to explore how existing digital safety mechanisms can be combined into a single, user-centered solution that emphasizes proactive support and personal control.
+
+The core idea behind Halo is to consolidate multiple safety functions into one configurable mobile application. Users can decide individually which safety options they want to activate based on their personal routines and risk perception. This modular approach allows Halo to adapt to different situations rather than enforcing a one-size-fits-all solution.
+
+A key focus of the solution is proactive check-in functionality. Halo sends automated push notifications during predefined situations. If the user does not respond within a set timeframe, the system automatically informs a designated guardian. This shifts the responsibility from actively seeking help to passive confirmation of safety, reducing cognitive and emotional burden in stressful moments.
+
+Manual emergency features remain available, ensuring that users can still actively request help when needed. By combining proactive automation with optional manual control, Halo aims to bridge the gap between existing safety tools and real-life user needs.
 
 ## 3. Problem Definition & Analysis (Lennard Kempa)
 ### 3.1. 📌 Description of the Central Problem
