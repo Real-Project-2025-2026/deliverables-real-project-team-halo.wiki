@@ -1,4 +1,5 @@
 # Final Report: Halo
+## Checkout the product demo here: https://www.dropbox.com/scl/fi/c9wd40qxp3ty5hekrrd91/Halo-Demo.mov?rlkey=vfjckqykkbob7idwx80r4mnn8&st=qc9ezbi4&dl=0
 <img width="960" height="540" alt="Title Slide-3" src="https://github.com/user-attachments/assets/678b04e8-b187-4282-9df9-5aa197cdb50b" />
 
 
