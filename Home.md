@@ -411,7 +411,7 @@ Halo is planned as a **subscription model**, aligned to competitor pricing and t
 **Planned pricing**
 -  **€4.99 / month**
 -  **€49.99 / year** *(annual discount, encourages retention and upfront cashflow)*  
--  Family plans
+-  Family plans **€89.99 / year**
 
 **Benchmark anchor**
 - Competitors like **Life360** price subscriptions around the same range, e.g. **~€5.99/month** (reference point used in our pricing decision).
