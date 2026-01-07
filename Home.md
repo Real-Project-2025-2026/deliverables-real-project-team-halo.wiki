@@ -230,45 +230,76 @@ Halo is planned as a **subscription model**, aligned to competitor pricing and t
 
 ## 10. Business Plan (Lennard Kempa)
 ________________________________________
-### 10.1 Value Proposition
-Halo’s value proposition is centered on providing proactive, personalized safety for individuals in everyday urban situations. The app aims to close the gap between objective urban safety and subjective feelings of insecurity by offering continuous support rather than purely reactive emergency solutions. Instead of only responding after a critical incident occurs, Halo focuses on prevention, reassurance, and emotional security.
-The value for users lies in the feeling of being accompanied and protected, especially in situations that are commonly perceived as unsafe, such as walking alone at night or using public transportation. Halo addresses emotions such as fear, loss of control, and isolation, which are explicitly highlighted in the slides as key challenges of urban safety. By doing so, the app enhances not only physical safety but also psychological well-being.
-Another important element of the value proposition is personalization. Halo adapts to individual routines and daily habits, making safety support relevant and practical in real-life contexts. This distinguishes Halo from competing solutions that rely on manual activation or emergency-only features. Overall, Halo offers users peace of mind, autonomy, and confidence in navigating urban environments.
-________________________________________
-### 10.2 Customer Segments
-Halo targets clearly defined customer segments that are particularly affected by feelings of urban insecurity. The primary customer group consists of women aged 18–30 living in urban areas, with a strong focus on students and young professionals. This segment is characterized by high smartphone usage, digital affinity, and openness to subscription-based services.
-Students are a key segment due to their lifestyle and mobility patterns. They frequently rely on public transportation, participate in social activities during evening hours, and often live away from family support systems. These factors increase their perceived vulnerability and make them more likely to seek digital safety solutions.
-Young urban professionals represent another important segment. Their daily routines often include commuting during early mornings or late evenings, moving through different parts of the city, and spending time alone in public spaces. Halo addresses their need for reliable and unobtrusive safety support integrated into everyday life.
-In the broader market, Halo also considers women aged 15–50 in urban areas as part of the total addressable market, while initially focusing on tech-affine early adopters to ensure strong adoption and engagement.
-________________________________________
-### 10.3 Channels
-Halo is distributed exclusively through digital channels, with the mobile application available in both major app stores. This includes the Apple App Store and the Google Play Store, ensuring accessibility for the vast majority of smartphone users. App store distribution allows Halo to reach its target audience efficiently and supports rapid scaling without physical infrastructure.
-In addition to app stores, user acquisition is supported through campus marketing and social media channels. Universities serve as important environments for reaching students directly, while social media platforms enable targeted communication with young urban women and professionals.
-A referral system further supports organic growth by encouraging existing users to invite others. These channels align with the digital habits of the target group and ensure that Halo remains easily discoverable, accessible, and integrated into users’ everyday digital ecosystems.
-________________________________________
-### 10.4 Customer Relationships
-Customer relationships at Halo are designed to be digital, continuous, and subscription-based. Users interact with the service primarily through the app, which provides ongoing safety support rather than one-time interactions. The subscription model encourages long-term engagement and establishes a continuous relationship between Halo and its users.
-A free trial lowers the entry barrier and allows users to experience the value of the app before committing financially. This builds trust and reduces hesitation, which is particularly important for safety-related services. Personalization features further strengthen the relationship by adapting the app to individual routines and needs.
-Community-oriented features, such as planned functions like “Walk Together,” support a sense of connection and shared responsibility. Overall, Halo’s customer relationships are based on trust, reliability, and emotional reassurance, while remaining largely automated and scalable.
-________________________________________
-### 10.5 Revenue Streams
-Halo generates revenue through a subscription-based pricing model, which represents the sole revenue stream presented in the slides. Users can choose between multiple subscription options, including a monthly plan (€4.99), a yearly plan (€49.99), and a family plan (€89.99). This tiered structure allows Halo to address different usage patterns and household needs.
-The subscription model ensures recurring and predictable revenue, which is particularly suitable for a digital service with ongoing value. As the number of active users increases, revenue scales accordingly without the need for proportional increases in operational costs.
-A free trial is offered to attract new users and increase conversion rates. Financial projections in the slides indicate strong growth in both user numbers and revenue over time, highlighting the long-term sustainability of the revenue model.
-________________________________________
-### 10.6 Key Activities
-Halo’s key activities focus on the development, maintenance, and continuous improvement of the mobile application. This includes software development, feature updates, and ensuring reliable technical performance. Planned AI-supported safety features indicate a strong emphasis on innovation and long-term technological advancement.
-Another central activity is user research and behavior analysis, which is explicitly mentioned in the roadmap. Understanding user needs and usage patterns is essential for improving personalization and ensuring that the app remains relevant in real-life situations.
-Marketing and user acquisition represent additional key activities. Campus marketing, social media campaigns, and referral systems are essential for reaching the target audience and expanding the user base. Together, these activities ensure product quality, user engagement, and sustainable growth.
-________________________________________
-### 10.7 Key Resources
-The most important key resources of Halo are its technology, intellectual property, and team. The mobile application itself, including its underlying code and system architecture, represents the core intellectual property of the company. This proprietary technology enables Halo to deliver its unique value proposition and differentiate itself from competitors.
-Human resources also play a crucial role. The slides present a multidisciplinary founding team covering areas such as app development, UX and strategy, market research, and business operations. This combination of skills supports both technical development and strategic growth.
-Additionally, the digital infrastructure required to operate the app, such as servers and development tools, constitutes an essential resource. Together, these resources form the foundation for Halo’s functionality, scalability, and competitive advantage.
-________________________________________
-### 10.8 Cost Structure
-Halo’s cost structure consists primarily of product and technology costs, marketing and user acquisition costs, and operational expenses. Product-related costs include app development, maintenance, and future feature expansion, particularly in relation to AI-supported functionalities.
-Marketing costs are high, especially during early growth phases. Campus marketing, social media campaigns, and referral incentives require continuous investment to attract and retain users. These costs are essential for building a strong user base and achieving market penetration.
+### 10.1 Value Proposition 🛡️✨  
+Halo’s value proposition is centered on providing proactive, personalized safety for individuals in everyday urban situations. The app aims to close the gap between objective urban safety and subjective feelings of insecurity by offering continuous support rather than purely reactive emergency solutions. Instead of only responding after a critical incident occurs, Halo focuses on prevention, reassurance, and emotional security.  
+
+The value for users lies in the feeling of being accompanied and protected, especially in situations that are commonly perceived as unsafe, such as walking alone at night or using public transportation. Halo addresses emotions such as fear, loss of control, and isolation, which are explicitly highlighted in the slides as key challenges of urban safety. By doing so, the app enhances not only physical safety but also psychological well-being.  
+
+Another important element of the value proposition is personalization. Halo adapts to individual routines and daily habits, making safety support relevant and practical in real-life contexts. This distinguishes Halo from competing solutions that rely on manual activation or emergency-only features. Overall, Halo offers users peace of mind, autonomy, and confidence in navigating urban environments.  
+
+---
+
+### 10.2 Customer Segments 🎯👥  
+Halo targets clearly defined customer segments that are particularly affected by feelings of urban insecurity. The primary customer group consists of women aged 18–30 living in urban areas, with a strong focus on students and young professionals. This segment is characterized by high smartphone usage, digital affinity, and openness to subscription-based services.  
+
+Students are a key segment due to their lifestyle and mobility patterns. They frequently rely on public transportation, participate in social activities during evening hours, and often live away from family support systems. These factors increase their perceived vulnerability and make them more likely to seek digital safety solutions.  
+
+Young urban professionals represent another important segment. Their daily routines often include commuting during early mornings or late evenings, moving through different parts of the city, and spending time alone in public spaces. Halo addresses their need for reliable and unobtrusive safety support integrated into everyday life.  
+
+In the broader market, Halo also considers women aged 15–50 in urban areas as part of the total addressable market, while initially focusing on tech-affine early adopters to ensure strong adoption and engagement.  
+
+---
+
+### 10.3 Channels 📲🌍  
+Halo is distributed exclusively through digital channels, with the mobile application available in both major app stores. This includes the Apple App Store and the Google Play Store, ensuring accessibility for the vast majority of smartphone users. App store distribution allows Halo to reach its target audience efficiently and supports rapid scaling without physical infrastructure.  
+
+In addition to app stores, user acquisition is supported through campus marketing and social media channels. Universities serve as important environments for reaching students directly, while social media platforms enable targeted communication with young urban women and professionals.  
+
+A referral system further supports organic growth by encouraging existing users to invite others. These channels align with the digital habits of the target group and ensure that Halo remains easily discoverable, accessible, and integrated into users’ everyday digital ecosystems.  
+
+---
+
+### 10.4 Customer Relationships 🤝🔁  
+Customer relationships at Halo are designed to be digital, continuous, and subscription-based. Users interact with the service primarily through the app, which provides ongoing safety support rather than one-time interactions. The subscription model encourages long-term engagement and establishes a continuous relationship between Halo and its users.  
+
+A free trial lowers the entry barrier and allows users to experience the value of the app before committing financially. This builds trust and reduces hesitation, which is particularly important for safety-related services. Personalization features further strengthen the relationship by adapting the app to individual routines and needs.  
+
+Community-oriented features, such as planned functions like “Walk Together,” support a sense of connection and shared responsibility. Overall, Halo’s customer relationships are based on trust, reliability, and emotional reassurance, while remaining largely automated and scalable.  
+
+---
+
+### 10.5 Revenue Streams 💳📈  
+Halo generates revenue through a subscription-based pricing model, which represents the sole revenue stream presented in the slides. Users can choose between multiple subscription options, including a monthly plan (€4.99), a yearly plan (€49.99), and a family plan (€89.99). This tiered structure allows Halo to address different usage patterns and household needs.  
+
+The subscription model ensures recurring and predictable revenue, which is particularly suitable for a digital service with ongoing value. As the number of active users increases, revenue scales accordingly without the need for proportional increases in operational costs.  
+
+A free trial is offered to attract new users and increase conversion rates. Financial projections in the slides indicate strong growth in both user numbers and revenue over time, highlighting the long-term sustainability of the revenue model.  
+
+---
+
+### 10.6 Key Activities 🧩🚀  
+Halo’s key activities focus on the development, maintenance, and continuous improvement of the mobile application. This includes software development, feature updates, and ensuring reliable technical performance. Planned AI-supported safety features indicate a strong emphasis on innovation and long-term technological advancement.  
+
+Another central activity is user research and behavior analysis, which is explicitly mentioned in the roadmap. Understanding user needs and usage patterns is essential for improving personalization and ensuring that the app remains relevant in real-life situations.  
+
+Marketing and user acquisition represent additional key activities. Campus marketing, social media campaigns, and referral systems are essential for reaching the target audience and expanding the user base. Together, these activities ensure product quality, user engagement, and sustainable growth.  
+
+---
+
+### 10.7 Key Resources 🧠🛠️  
+The most important key resources of Halo are its technology, intellectual property, and team. The mobile application itself, including its underlying code and system architecture, represents the core intellectual property of the company. This proprietary technology enables Halo to deliver its unique value proposition and differentiate itself from competitors.  
+
+Human resources also play a crucial role. The slides present a multidisciplinary founding team covering areas such as app development, UX and strategy, market research, and business operations. This combination of skills supports both technical development and strategic growth.  
+
+Additionally, the digital infrastructure required to operate the app, such as servers and development tools, constitutes an essential resource. Together, these resources form the foundation for Halo’s functionality, scalability, and competitive advantage.  
+
+---
+
+### 10.8 Cost Structure 💰⚙️  
+Halo’s cost structure consists primarily of product and technology costs, marketing and user acquisition costs, and operational expenses. Product-related costs include app development, maintenance, and future feature expansion, particularly in relation to AI-supported functionalities.  
+
+Marketing costs are high, especially during early growth phases. Campus marketing, social media campaigns, and referral incentives require continuous investment to attract and retain users. These costs are essential for building a strong user base and achieving market penetration.  
+
 Operational and support costs include customer service, internal coordination, and general business operations. The financial overview in the slides indicates rising costs alongside increasing revenue, with a break-even point expected as the user base grows. This reflects a typical digital startup cost structure with high initial investment and improving margins over time.
 
 
