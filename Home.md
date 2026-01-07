@@ -1,4 +1,4 @@
-# Halo App
+# Final Report: Halo
 
 ## 1. Executive Summary (Florian)
 - Kurze Zusammenfassung des gesamten Projekts  
