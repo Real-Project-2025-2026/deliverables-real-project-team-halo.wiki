@@ -38,10 +38,120 @@ In conclusion, the problem affects individuals, social groups, and institutions 
 - Verwendete Methoden (z. B. Umfragen, Recherche, Interviews)  
 - Begründung der Methodenwahl  
 
-## 5. Marktanalyse (Market Analysis) (Yannick)
-- Zielmarkt  
-- Marktgröße und Trends  
-- Zielgruppe und Kundenbedürfnisse  
+## 5. 📊 Market Analysis  
+*(Owner: Yannick)*
+
+This section explains **who Halo is built for**, **how big the opportunity is**, and **how we derived our market numbers** using a transparent TAM–SAM–SOM approach.
+
+---
+
+### 5.1 🎯 Target Market (Who we serve)
+
+Halo is designed for **women aged 15–50 living in urban areas in Germany** who **regularly feel unsafe in public spaces** (especially when walking alone, commuting at night, or going home after events).
+
+**Why this segment?**
+- ✅ **High relevance:** personal safety concerns are strongly present in this demographic  
+- ✅ **High reachability:** strong smartphone penetration and daily app usage  
+- ✅ **Clear use-case:** “going home safely” is a repeated, frequent real-life situation  
+- ✅ **Strong willingness to adopt:** safety-related apps already show traction internationally
+
+**Core persona (short):**  
+👩‍🎓 *Student / young professional (15–50), urban, often traveling alone, wants a safety solution that works without constant manual actions.*
+
+---
+
+### 5.2 📈 Market Size (TAM–SAM–SOM)
+
+We used the **TAM–SAM–SOM framework** to structure our market sizing.  
+Important: TAM–SAM–SOM is not about “when we make money”, but about **how big the market is and what portion we can realistically target**—especially in the early phase.
+
+---
+
+#### 🟦 TAM — Total Addressable Market  
+**Definition:** Everyone who could theoretically benefit from Halo.
+
+**Scope (Germany):**  
+Women aged **15–50**, living in **urban areas**, with **regular feelings of insecurity**.
+
+**Calculation logic (transparent):**
+- **17.4M** women aged **15–50 in Germany** *(Destatis)*  
+- **~77%** live in **urban areas** *(Destatis urbanization share)*  
+- **~60%** report feeling unsafe (e.g., at night / in public) *(Statista / YouGov)*  
+➡️ Results in **~8.0M women** as a realistic *addressable* safety-relevant market
+
+**TAM estimate:**  
+👥 **~8.0 million potential users**  
+💶 **~€23M / year** (high-level revenue opportunity estimate shown in the slide)
+
+---
+
+#### 🟦 SAM — Serviceable Available Market  
+**Definition:** The part of TAM that is realistically reachable and likely to use a digital solution.
+
+**Scope:**  
+Tech-affine women with high smartphone usage and strong affinity for apps/tools.
+
+**Logic:**  
+From TAM, we narrow down to users who are **highly reachable digitally** and **likely to install/use a safety app**:
+- **~96% smartphone usage** *(Bitkom)*  
+- plus strong app usage readiness as part of our target’s daily behavior  
+➡️ conservative reduction from **~8.0M → ~6.1–6.5M**
+
+**SAM estimate:**  
+👥 **~6.1–6.5 million users**  
+💶 **~€18.5M / year** (as shown on the Market Opportunity slide)
+
+---
+
+#### 🟦 SOM — Serviceable Obtainable Market (Initial Target)  
+**Definition:** What we can realistically capture in the first growth phase given time, marketing capacity, and rollout strategy.
+
+**Scope:**  
+Students & young urban women in major German cities (reachable early target group).
+
+**Logic:**  
+- We focus on the segment where we can build fast traction:  
+  🎓 universities, campuses, urban hotspots, student communities  
+- Reachable early target: **~3.1M** *(Destatis-based reachable cluster as used in our slide assumptions)*  
+- Realistic **early adoption** in the first phase: **~5–10%** *(benchmark-based assumption)*  
+➡️ **~155,000–310,000** early users
+
+**SOM estimate:**  
+👥 **~155k–310k users**  
+💶 **~€0.8M–€1.8M / year** (using our pricing + typical conversion assumptions)
+
+---
+
+### 5.3 💸 Pricing & Revenue Assumptions (How the € values are derived)
+
+Halo is planned as a **subscription model**, aligned to competitor pricing and typical app monetization patterns.
+
+**Planned pricing**
+- 💳 **€4.99 / month**
+- 💳 **€49.99 / year** *(annual discount, encourages retention and upfront cashflow)*  
+- 👨‍👩‍👧 Family plan *(planned for later stages; see roadmap)*
+
+**Benchmark anchor**
+- Competitors like **Life360** price subscriptions around the same range, e.g. **~€5.99/month** (reference point used in our pricing decision).
+
+**Conversion logic (simplified)**
+- Not every user pays. Subscription apps often assume a **~5% paid conversion rate** (sometimes higher depending on value and urgency).  
+- For conservative planning we use:
+  - **5–10% adoption** from reachable early segment *(SOM step)*  
+  - then **~5% paid conversion** into subscription customers *(revenue step)*
+
+✅ This keeps the estimate realistic and defensible as an investor-style assumption.
+
+---
+
+### 5.4 🧠 Key Takeaways (Investor-style summary)
+
+📌 **Large addressable problem space** in Germany with a clearly defined demographic.  
+📌 **Strong digital reachability** (smartphone usage + app behavior).  
+📌 **Realistic early traction plan** via universities and urban communities.  
+📌 **Subscription business model** with competitor-aligned pricing and conservative conversion assumptions.
+
+---
 
 ## 6. Wettbewerbsanalyse (Competitor Analysis) (Augustin)
 - Hauptkonkurrenten  
