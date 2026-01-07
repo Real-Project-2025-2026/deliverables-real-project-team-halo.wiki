@@ -10,10 +10,28 @@
 - Ziel der Arbeit  
 - Aufbau des Reports  
 
-## 3. Problemdefinition & Analyse (Problem Analysis) (Lenny)
-- Beschreibung des zentralen Problems  
-- Warum ist dieses Problem relevant?  
-- Wer ist betroffen?  
+## 3. Problem Definition & Analysis (Lennard Kempa)
+3.1. Description of the Central Problem
+Urban safety is increasingly characterized by a contradiction between statistical security and individual perception. Cities such as Munich are officially considered safe, with well-developed infrastructure, public services, and law enforcement systems. Despite this, many residents—particularly women and young people—experience persistent feelings of insecurity in everyday urban situations. The central problem addressed in this analysis is therefore not limited to crime itself, but rather the gap between objective safety and subjective feelings of safety.
+This problem is intensified by the fact that most existing safety systems are fundamentally reactive. Traditional solutions such as emergency call numbers, police interventions, or basic safety applications typically become relevant only after a critical incident has already occurred. From the user’s perspective, this creates a sense of vulnerability during the moments before a potential threat arises. Situations like walking home alone at night, waiting at public transport stops, or moving through poorly lit areas often generate fear even when no direct danger is present.
+Additionally, urban environments can amplify feelings of insecurity through structural and social factors. Empty streets, unfamiliar neighborhoods, limited visibility, and the presence of strangers contribute to a loss of perceived control. For many individuals, especially those who regularly navigate cities alone, these experiences result in constant alertness and stress. The slides highlight emotions such as fear, isolation, and loss of control, which summarize the psychological dimension of the problem.
+Another core aspect of the problem is the lack of personalized safety solutions. Existing systems often apply the same response mechanism to all users, without considering individual routines, risk perceptions, or daily habits. As a result, users may feel that these solutions do not truly support them in real-life situations. The absence of proactive and individualized tools leaves a significant gap in urban safety, where people are technically protected but emotionally unprotected.
+In summary, the central problem is the mismatch between urban safety infrastructure and individual needs. While cities may function efficiently on an institutional level, many people still feel unsafe in their daily lives. This disconnect reveals a critical weakness in current safety approaches and underlines the need for solutions that address not only physical protection but also emotional reassurance.
+________________________________________
+3.2. Relevance of the Problem
+The relevance of perceived urban insecurity extends far beyond personal discomfort. Feeling unsafe has a direct and measurable impact on how individuals use public spaces, organize their daily routines, and participate in social life. People who experience insecurity often adapt their behavior by avoiding certain areas, limiting nighttime activities, or relying on others for accompaniment. These behavioral changes reduce personal freedom and negatively affect overall quality of life.
+From a psychological perspective, constant feelings of insecurity can lead to chronic stress, anxiety, and emotional exhaustion. Even in the absence of actual threats, the anticipation of danger creates mental pressure. Over time, this can weaken confidence, independence, and social engagement. The slides emphasize that safety is not only a physical condition but also an emotional state, making this issue particularly relevant in modern urban societies.
+The problem is also highly relevant on a societal and economic level. Cities rely on active participation in public life, including education, employment, nightlife, and cultural activities. When large parts of the population feel unsafe, urban spaces lose their function as inclusive and vibrant environments. This can affect universities, businesses, and public institutions that depend on accessibility and trust in public infrastructure.
+Technological development further increases the relevance of this issue. Smartphones are deeply integrated into everyday life, especially among young people. Despite this, their potential to provide proactive safety support remains underutilized. Many existing applications focus on emergency response rather than prevention or reassurance. This highlights a clear gap between technological possibilities and real user needs, reinforcing the importance of addressing the problem.
+Finally, the relevance of urban safety perception is closely linked to social equality. Certain groups experience insecurity more intensely than others, leading to unequal access to public space. Addressing this issue contributes to fairer urban participation and strengthens social cohesion. Therefore, the problem is not only relevant on an individual level but also represents a broader challenge for inclusive and sustainable urban development.
+________________________________________
+3.3. Who Is Affected by the Problem
+While urban safety concerns can affect all city residents, the impact is unevenly distributed across different social groups. The slides clearly identify women, particularly young women, as one of the most affected groups. Many women report heightened awareness of potential danger in public spaces and frequently adapt their behavior to minimize perceived risks. This includes changing routes, avoiding certain times of day, or limiting independence in urban mobility.
+Students represent another highly affected group. They often live in shared or temporary housing, rely heavily on public transportation, and maintain active social lives that extend into the evening or nighttime. Being away from familiar support systems increases feelings of vulnerability. For students new to a city, unfamiliar surroundings further intensify insecurity. The combination of independence and limited experience makes this group particularly sensitive to safety concerns.
+Young professionals in urban areas are also significantly impacted. Long working hours, commuting during off-peak times, and frequent movement across the city expose them to situations where they may feel unsafe. Despite being technologically skilled and economically active, they often lack tools that provide emotional reassurance and continuous support. This highlights that insecurity is not linked to a lack of competence but to environmental and situational factors.
+Beyond individuals, institutions such as universities, employers, and urban communities are indirectly affected. Persistent safety concerns can influence decisions about where people choose to study, work, or live. Cities that are perceived as unsafe may lose attractiveness, even if crime statistics suggest otherwise. This demonstrates that perception plays a crucial role in shaping urban reputation and development.
+In conclusion, the problem affects individuals, social groups, and institutions alike. It restricts freedom, influences behavior, and shapes how urban life is experienced. Addressing perceived insecurity is therefore essential not only for personal well-being but also for maintaining inclusive, dynamic, and livable cities.
+
 
 ## 4. Methodik & Datenerhebung (Methodology and Data Collection) (Florian)
 - Vorgehensweise  
@@ -45,11 +63,49 @@
 - Ergebnisse der Validierung  
 - Anpassungen und Verbesserungen  
 
-## 10. Businessplan (Lenny)
-- Geschäftsmodell  
-- Einnahmequellen  
-- Kostenstruktur  
-- Skalierungsmöglichkeiten  
+## 10. Business Plan (Lennard Kempa)
+________________________________________
+10.1 Value Proposition
+Halo’s value proposition is centered on providing proactive, personalized safety for individuals in everyday urban situations. The app aims to close the gap between objective urban safety and subjective feelings of insecurity by offering continuous support rather than purely reactive emergency solutions. Instead of only responding after a critical incident occurs, Halo focuses on prevention, reassurance, and emotional security.
+The value for users lies in the feeling of being accompanied and protected, especially in situations that are commonly perceived as unsafe, such as walking alone at night or using public transportation. Halo addresses emotions such as fear, loss of control, and isolation, which are explicitly highlighted in the slides as key challenges of urban safety. By doing so, the app enhances not only physical safety but also psychological well-being.
+Another important element of the value proposition is personalization. Halo adapts to individual routines and daily habits, making safety support relevant and practical in real-life contexts. This distinguishes Halo from competing solutions that rely on manual activation or emergency-only features. Overall, Halo offers users peace of mind, autonomy, and confidence in navigating urban environments.
+________________________________________
+10.2 Customer Segments
+Halo targets clearly defined customer segments that are particularly affected by feelings of urban insecurity. The primary customer group consists of women aged 18–30 living in urban areas, with a strong focus on students and young professionals. This segment is characterized by high smartphone usage, digital affinity, and openness to subscription-based services.
+Students are a key segment due to their lifestyle and mobility patterns. They frequently rely on public transportation, participate in social activities during evening hours, and often live away from family support systems. These factors increase their perceived vulnerability and make them more likely to seek digital safety solutions.
+Young urban professionals represent another important segment. Their daily routines often include commuting during early mornings or late evenings, moving through different parts of the city, and spending time alone in public spaces. Halo addresses their need for reliable and unobtrusive safety support integrated into everyday life.
+In the broader market, Halo also considers women aged 15–50 in urban areas as part of the total addressable market, while initially focusing on tech-affine early adopters to ensure strong adoption and engagement.
+________________________________________
+10.3 Channels
+Halo is distributed exclusively through digital channels, with the mobile application available in both major app stores. This includes the Apple App Store and the Google Play Store, ensuring accessibility for the vast majority of smartphone users. App store distribution allows Halo to reach its target audience efficiently and supports rapid scaling without physical infrastructure.
+In addition to app stores, user acquisition is supported through campus marketing and social media channels. Universities serve as important environments for reaching students directly, while social media platforms enable targeted communication with young urban women and professionals.
+A referral system further supports organic growth by encouraging existing users to invite others. These channels align with the digital habits of the target group and ensure that Halo remains easily discoverable, accessible, and integrated into users’ everyday digital ecosystems.
+________________________________________
+10.4 Customer Relationships
+Customer relationships at Halo are designed to be digital, continuous, and subscription-based. Users interact with the service primarily through the app, which provides ongoing safety support rather than one-time interactions. The subscription model encourages long-term engagement and establishes a continuous relationship between Halo and its users.
+A free trial lowers the entry barrier and allows users to experience the value of the app before committing financially. This builds trust and reduces hesitation, which is particularly important for safety-related services. Personalization features further strengthen the relationship by adapting the app to individual routines and needs.
+Community-oriented features, such as planned functions like “Walk Together,” support a sense of connection and shared responsibility. Overall, Halo’s customer relationships are based on trust, reliability, and emotional reassurance, while remaining largely automated and scalable.
+________________________________________
+10.5 Revenue Streams
+Halo generates revenue through a subscription-based pricing model, which represents the sole revenue stream presented in the slides. Users can choose between multiple subscription options, including a monthly plan (€4.99), a yearly plan (€49.99), and a family plan (€89.99). This tiered structure allows Halo to address different usage patterns and household needs.
+The subscription model ensures recurring and predictable revenue, which is particularly suitable for a digital service with ongoing value. As the number of active users increases, revenue scales accordingly without the need for proportional increases in operational costs.
+A free trial is offered to attract new users and increase conversion rates. Financial projections in the slides indicate strong growth in both user numbers and revenue over time, highlighting the long-term sustainability of the revenue model.
+________________________________________
+10.6 Key Activities
+Halo’s key activities focus on the development, maintenance, and continuous improvement of the mobile application. This includes software development, feature updates, and ensuring reliable technical performance. Planned AI-supported safety features indicate a strong emphasis on innovation and long-term technological advancement.
+Another central activity is user research and behavior analysis, which is explicitly mentioned in the roadmap. Understanding user needs and usage patterns is essential for improving personalization and ensuring that the app remains relevant in real-life situations.
+Marketing and user acquisition represent additional key activities. Campus marketing, social media campaigns, and referral systems are essential for reaching the target audience and expanding the user base. Together, these activities ensure product quality, user engagement, and sustainable growth.
+________________________________________
+10.7 Key Resources
+The most important key resources of Halo are its technology, intellectual property, and team. The mobile application itself, including its underlying code and system architecture, represents the core intellectual property of the company. This proprietary technology enables Halo to deliver its unique value proposition and differentiate itself from competitors.
+Human resources also play a crucial role. The slides present a multidisciplinary founding team covering areas such as app development, UX and strategy, market research, and business operations. This combination of skills supports both technical development and strategic growth.
+Additionally, the digital infrastructure required to operate the app, such as servers and development tools, constitutes an essential resource. Together, these resources form the foundation for Halo’s functionality, scalability, and competitive advantage.
+________________________________________
+10.8 Cost Structure
+Halo’s cost structure consists primarily of product and technology costs, marketing and user acquisition costs, and operational expenses. Product-related costs include app development, maintenance, and future feature expansion, particularly in relation to AI-supported functionalities.
+Marketing costs are high, especially during early growth phases. Campus marketing, social media campaigns, and referral incentives require continuous investment to attract and retain users. These costs are essential for building a strong user base and achieving market penetration.
+Operational and support costs include customer service, internal coordination, and general business operations. The financial overview in the slides indicates rising costs alongside increasing revenue, with a break-even point expected as the user base grows. This reflects a typical digital startup cost structure with high initial investment and improving margins over time.
+
 
 ## 11. Finanzplan (Profit & Loss) (Florian)
 - Umsatzprognose  
