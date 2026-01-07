@@ -446,7 +446,7 @@ This makes the core market gap visible: many tools are either **reactive** (help
 
 ### 6.1 Framework (How we compare competitors)
 
-<img width="1024" height="576" alt="Bildschirmfoto 2026-01-07 um 17 59 20" src="https://github.com/user-attachments/assets/683583fc-f81c-43cf-b22e-1a073956deb8" />
+<img width="960" height="540" alt="Bildschirmfoto 2026-01-07 um 17 59 20" src="https://github.com/user-attachments/assets/683583fc-f81c-43cf-b22e-1a073956deb8" />
 
 
 The competitor matrix uses two axes:
