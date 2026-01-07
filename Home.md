@@ -184,10 +184,139 @@ Beyond individuals, institutions such as universities, employers, and urban comm
 In conclusion, the problem affects individuals, social groups, and institutions alike. It restricts freedom, influences behavior, and shapes how urban life is experienced. Addressing perceived insecurity is therefore essential not only for personal well-being but also for maintaining inclusive, dynamic, and livable cities.
 
 
-## 4. Methodik & Datenerhebung (Methodology and Data Collection) (Florian)
-- Vorgehensweise  
-- Verwendete Methoden (z. B. Umfragen, Recherche, Interviews)  
-- Begründung der Methodenwahl  
+## 4. Methodology & Data Collection 📊
+
+> **Purpose of this chapter:**  
+> To explain how the problem of perceived urban insecurity was explored, validated, and translated into design decisions for the Halo solution.
+
+---
+
+### 4.1 Methodological Approach
+
+The methodological approach of this project is **qualitative and exploratory** in nature. This approach was deliberately chosen because the central research focus lies on **subjective perceptions of safety**, **emotional responses**, and **everyday behavior**, rather than on objective crime statistics.
+
+Perceived insecurity is a **psychological and situational phenomenon**. Emotions such as fear, isolation, and loss of control are highly individual and context-dependent, which makes them unsuitable for purely quantitative measurement. Qualitative methods allow for deeper insight into how and why these feelings emerge in everyday urban situations.
+
+Given the **academic scope**, **limited timeframe**, and **early-stage nature** of the project, the objective of this methodology was **not statistical proof**, but rather the identification of **recurring patterns and unmet needs** that could inform solution design.
+
+---
+
+### 4.2 Research Objectives
+
+The methodological process was guided by the following research objectives:
+
+- Explore how individuals experience perceived insecurity in everyday urban situations  
+- Identify emotional and situational triggers leading to feelings of unsafety  
+- Understand existing coping behaviors and informal safety strategies  
+- Assess whether proactive and automated safety mechanisms address an existing gap  
+
+These objectives directly build on the **problem definition presented in Chapter 3** and serve as the foundation for the solution concept.
+
+---
+
+### 4.3 Data Collection Methods
+
+To address the research objectives, a **combination of qualitative methods** was applied:
+
+#### Desk Research
+Relevant literature, public studies, and reports on:
+- urban safety  
+- gender-specific safety concerns  
+- perceived insecurity  
+
+were reviewed to provide **contextual grounding** and theoretical background.
+
+#### Qualitative Interviews
+Open, semi-structured interviews were conducted with individuals from the target group. The focus lay on:
+- personal experiences  
+- emotional reactions  
+- everyday behaviors related to urban safety  
+
+Participants were encouraged to describe situations **in their own words**, rather than responding to predefined answer options.
+
+#### Prototype-Based Discussion
+A functional prototype of the Halo concept was presented as a **discussion stimulus**. This enabled participants to react to concrete features such as:
+- automated check-ins  
+- guardian notifications  
+- configurability  
+
+and helped translate abstract ideas into tangible user perceptions.
+
+---
+
+### 4.4 Interview Design
+
+The interviews followed an **open and semi-structured format**. A flexible interview guide ensured that key themes were addressed while allowing space for spontaneous responses and individual storytelling.
+
+**Core interview themes included:**
+- Situations perceived as unsafe in urban environments  
+- Emotional reactions and perceived causes of insecurity  
+- Existing safety-related habits and behaviors  
+- Limitations of current safety solutions  
+- Reactions to proactive and automated safety support  
+
+This design minimized interviewer bias and supported honest and reflective responses.
+
+---
+
+### 4.5 Target Group and Sampling
+
+The interviews focused on **women aged 18–30 living in urban environments**, with particular emphasis on:
+- students  
+- young professionals  
+
+This group was selected due to:
+- frequent exposure to situations associated with perceived insecurity  
+- high mobility in urban spaces  
+- strong digital affinity  
+
+The sample size was intentionally **limited and non-representative**, reflecting the **exploratory character** of the project.
+
+---
+
+### 4.6 Key Qualitative Findings and Problem Validation
+
+This section represents the **central validation of the problem** identified in Chapter 3.
+
+Across interviews, several **consistent patterns** emerged that directly support the previously defined problem:
+
+**Perceived insecurity as emotional and situational**  
+Participants described insecurity as arising **before any concrete danger is present**, confirming the gap between objective safety and subjective perception.
+
+**Feelings of isolation and loss of control**  
+Urban situations such as walking home at night, waiting for public transport, or moving through unfamiliar areas were repeatedly described as moments where insecurity intensifies due to **being alone**, rather than visible threats.
+
+**Calling someone while walking home**  
+A particularly strong behavioral pattern emerged: many participants reported calling someone while walking home when feeling unsafe. Importantly, this behavior was **not motivated by the expectation of direct intervention**. Participants explicitly stated that they were aware the person on the phone could not actively help in case of danger. Instead, the call provided **emotional reassurance and a sense of presence**, reducing feelings of isolation.
+
+This behavior strongly validates the assumption that **perceived safety is closely linked to emotional reassurance rather than emergency response**.
+
+**Limitations of existing safety apps**  
+Existing safety applications were often described as **reactive and cognitively demanding**. Participants highlighted that manual activation in stressful situations requires awareness and decisiveness that may not always be present. As a result, such solutions are often not used consistently.
+
+**Perception of proactive and automated support**  
+The idea of proactive and automated safety support was generally perceived as **relieving rather than intrusive**. Automated check-ins and escalation mechanisms were described as supportive because they shift responsibility from actively seeking help to passively confirming safety.
+
+---
+
+### 4.7 Methodological Limitations
+
+The qualitative nature of the study and the limited sample size do not allow for generalization to the broader population. Additionally, feedback was collected at an early conceptual stage, limiting conclusions about long-term usage or monetization.
+
+However, these limitations align with the **exploratory objectives** of an academic entrepreneurship project and do not undermine the validity of the identified patterns.
+
+---
+
+### 4.8 Implications for Further Validation
+
+The methodological findings directly informed the design of the Halo solution. The strong emphasis on:
+- emotional reassurance  
+- automation  
+- user control  
+
+is reflected in the core features of the app.
+
+Future validation is planned through a **structured beta phase**, allowing observation of real-world usage and a gradual transition from qualitative exploration to more structured validation methods. 
 
 ## 5. 📊 Market Analysis  
 *(Owner: Yannik)*
