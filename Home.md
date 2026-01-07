@@ -278,7 +278,7 @@ Operational and support costs include customer service, internal coordination, a
 - Gewinn- / Verlustrechnung  
 - Wirtschaftlichkeit  
 
-## 12. Team (Yannick)
+## 12. Team (Yannik)
 ### Meet the Founding Team 👥
 
 Halo is built by a multidisciplinary team combining technical expertise, business thinking, and user-centered design. Each team member brings a clear focus area while working closely together on the overall product vision.
@@ -300,7 +300,7 @@ Karim is the main developer of the Halo app. He is responsible for the technical
 
 ---
 
-### Yannick Fuchs — UX & Strategy 🎨  
+### Yannik Fuchs — UX & Strategy 🎨  
 Yannick is responsible for user experience, product strategy, and the overall product vision. He focuses on translating user needs into intuitive features and shaping Halo’s long-term roadmap and positioning.
 
 ---
