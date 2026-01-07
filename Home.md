@@ -1,4 +1,5 @@
 # Final Report: Halo
+<img width="1920" height="1080" alt="Title Slide" src="https://github.com/user-attachments/assets/34b93015-bcee-466e-8186-11ee84fa6145" />
 
 ## 1. Executive Summary (Florian)
 - Kurze Zusammenfassung des gesamten Projekts  
