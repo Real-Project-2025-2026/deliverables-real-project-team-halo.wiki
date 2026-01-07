@@ -11,31 +11,55 @@
 - Aufbau des Reports  
 
 ## 3. Problem Definition & Analysis (Lennard Kempa)
-### 3.1. 🏙️ Description of the Central Problem
+### 3.1. 📌 Description of the Central Problem
 
-> Urban safety is increasingly characterized by a contradiction between statistical security and individual perception. Cities such as Munich are officially considered safe, with well-developed infrastructure, public services, and law enforcement systems. Despite this, many residents—particularly women and young people—experience persistent feelings of insecurity in everyday urban situations. The central problem addressed in this analysis is therefore not limited to crime itself, but rather the gap between objective safety and subjective feelings of safety.  
->  
-> This problem is intensified by the fact that most existing safety systems are fundamentally reactive. Traditional solutions such as emergency call numbers, police interventions, or basic safety applications typically become relevant only after a critical incident has already occurred. From the user’s perspective, this creates a sense of vulnerability during the moments before a potential threat arises. Situations like walking home alone at night, waiting at public transport stops, or moving through poorly lit areas often generate fear even when no direct danger is present.  
->  
-> Additionally, urban environments can amplify feelings of insecurity through structural and social factors. Empty streets, unfamiliar neighborhoods, limited visibility, and the presence of strangers contribute to a loss of perceived control. For many individuals, especially those who regularly navigate cities alone, these experiences result in constant alertness and stress. The slides highlight emotions such as fear, isolation, and loss of control, which summarize the psychological dimension of the problem.  
->  
-> Another core aspect of the problem is the lack of personalized safety solutions. Existing systems often apply the same response mechanism to all users, without considering individual routines, risk perceptions, or daily habits. As a result, users may feel that these solutions do not truly support them in real-life situations. The absence of proactive and individualized tools leaves a significant gap in urban safety, where people are technically protected but emotionally unprotected.  
->  
-> In summary, the central problem is the mismatch between urban safety infrastructure and individual needs. While cities may function efficiently on an institutional level, many people still feel unsafe in their daily lives. This disconnect reveals a critical weakness in current safety approaches and underlines the need for solutions that address not only physical protection but also emotional reassurance.
+> **Key takeaway:** The core issue is the gap between **objective safety** and **subjective feelings of safety**.
 
 ---
 
-### 3.2. 📌 Relevance of the Problem
+Urban safety is increasingly characterized by a contradiction between statistical security and individual perception. Cities such as Munich are officially considered safe, with well-developed infrastructure, public services, and law enforcement systems. Despite this, many residents—particularly women and young people—experience persistent feelings of insecurity in everyday urban situations. The central problem addressed in this analysis is therefore not limited to crime itself, but rather the gap between objective safety and subjective feelings of safety.
 
-> The relevance of perceived urban insecurity extends far beyond personal discomfort. Feeling unsafe has a direct and measurable impact on how individuals use public spaces, organize their daily routines, and participate in social life. People who experience insecurity often adapt their behavior by avoiding certain areas, limiting nighttime activities, or relying on others for accompaniment. These behavioral changes reduce personal freedom and negatively affect overall quality of life.  
->  
-> From a psychological perspective, constant feelings of insecurity can lead to chronic stress, anxiety, and emotional exhaustion. Even in the absence of actual threats, the anticipation of danger creates mental pressure. Over time, this can weaken confidence, independence, and social engagement. The slides emphasize that safety is not only a physical condition but also an emotional state, making this issue particularly relevant in modern urban societies.  
->  
-> The problem is also highly relevant on a societal and economic level. Cities rely on active participation in public life, including education, employment, nightlife, and cultural activities. When large parts of the population feel unsafe, urban spaces lose their function as inclusive and vibrant environments. This can affect universities, businesses, and public institutions that depend on accessibility and trust in public infrastructure.  
->  
-> Technological development further increases the relevance of this issue. Smartphones are deeply integrated into everyday life, especially among young people. Despite this, their potential to provide proactive safety support remains underutilized. Many existing applications focus on emergency response rather than prevention or reassurance. This highlights a clear gap between technological possibilities and real user needs, reinforcing the importance of addressing the problem.  
->  
-> Finally, the relevance of urban safety perception is closely linked to social equality. Certain groups experience insecurity more intensely than others, leading to unequal access to public space. Addressing this issue contributes to fairer urban participation and strengthens social cohesion. Therefore, the problem is not only relevant on an individual level but also represents a broader challenge for inclusive and sustainable urban development.
+---
+
+This problem is intensified by the fact that most existing safety systems are fundamentally reactive. Traditional solutions such as emergency call numbers, police interventions, or basic safety applications typically become relevant only after a critical incident has already occurred. From the user’s perspective, this creates a sense of vulnerability during the moments before a potential threat arises. Situations like walking home alone at night, waiting at public transport stops, or moving through poorly lit areas often generate fear even when no direct danger is present.
+
+---
+
+Additionally, urban environments can amplify feelings of insecurity through structural and social factors. Empty streets, unfamiliar neighborhoods, limited visibility, and the presence of strangers contribute to a loss of perceived control. For many individuals, especially those who regularly navigate cities alone, these experiences result in constant alertness and stress. The slides highlight emotions such as fear, isolation, and loss of control, which summarize the psychological dimension of the problem.
+
+---
+
+Another core aspect of the problem is the lack of personalized safety solutions. Existing systems often apply the same response mechanism to all users, without considering individual routines, risk perceptions, or daily habits. As a result, users may feel that these solutions do not truly support them in real-life situations. The absence of proactive and individualized tools leaves a significant gap in urban safety, where people are technically protected but emotionally unprotected.
+
+---
+
+In summary, the central problem is the mismatch between urban safety infrastructure and individual needs. While cities may function efficiently on an institutional level, many people still feel unsafe in their daily lives. This disconnect reveals a critical weakness in current safety approaches and underlines the need for solutions that address not only physical protection but also emotional reassurance.
+
+---
+
+### 3.2. 📍 Relevance of the Problem
+
+> **Key takeaway:** Feeling unsafe changes behavior, reduces freedom, and impacts quality of life—even without direct incidents.
+
+---
+
+The relevance of perceived urban insecurity extends far beyond personal discomfort. Feeling unsafe has a direct and measurable impact on how individuals use public spaces, organize their daily routines, and participate in social life. People who experience insecurity often adapt their behavior by avoiding certain areas, limiting nighttime activities, or relying on others for accompaniment. These behavioral changes reduce personal freedom and negatively affect overall quality of life.
+
+---
+
+From a psychological perspective, constant feelings of insecurity can lead to chronic stress, anxiety, and emotional exhaustion. Even in the absence of actual threats, the anticipation of danger creates mental pressure. Over time, this can weaken confidence, independence, and social engagement. The slides emphasize that safety is not only a physical condition but also an emotional state, making this issue particularly relevant in modern urban societies.
+
+---
+
+The problem is also highly relevant on a societal and economic level. Cities rely on active participation in public life, including education, employment, nightlife, and cultural activities. When large parts of the population feel unsafe, urban spaces lose their function as inclusive and vibrant environments. This can affect universities, businesses, and public institutions that depend on accessibility and trust in public infrastructure.
+
+---
+
+Technological development further increases the relevance of this issue. Smartphones are deeply integrated into everyday life, especially among young people. Despite this, their potential to provide proactive safety support remains underutilized. Many existing applications focus on emergency response rather than prevention or reassurance. This highlights a clear gap between technological possibilities and real user needs, reinforcing the importance of addressing the problem.
+
+---
+
+Finally, the relevance of urban safety perception is closely linked to social equality. Certain groups experience insecurity more intensely than others, leading to unequal access to public space. Addressing this issue contributes to fairer urban participation and strengthens social cohesion. Therefore, the problem is not only relevant on an individual level but also represents a broader challenge for inclusive and sustainable urban development.
 
 ---
 
