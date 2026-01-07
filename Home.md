@@ -184,7 +184,7 @@ Beyond individuals, institutions such as universities, employers, and urban comm
 In conclusion, the problem affects individuals, social groups, and institutions alike. It restricts freedom, influences behavior, and shapes how urban life is experienced. Addressing perceived insecurity is therefore essential not only for personal well-being but also for maintaining inclusive, dynamic, and livable cities.
 
 
-## 4. Methodology & Data Collection 📊
+## 4. Methodology & Data Collection 📊 (Florian)
 
 > **Purpose of this chapter:**  
 > To explain how the problem of perceived urban insecurity was explored, validated, and translated into design decisions for the Halo solution.
@@ -435,8 +435,7 @@ Halo is planned as a **subscription model**, aligned to competitor pricing and t
 
 ---
 
-## 6. Wettbewerbsanalyse 🧭 (Competitor Analysis) (Augustin) 
-*(Author: Augustin Cerfreda)*
+## 6. Wettbewerbsanalyse 🧭 (Competitor Analysis) (Augustin)
 
 To position Halo within the existing safety app landscape, we compare key competitors using a two-dimensional framework. The analysis focuses on (1) how **proactive vs. reactive** a solution is and (2) how **manual vs. automatic** its safety mechanism works in real life.
 
@@ -545,7 +544,7 @@ The target group analysis differentiated between primary and secondary users:
 
 **Secondary Users (Guardians)**: Trusted contacts who want to be informed about their protectees' status, with specific requirements regarding information density and alert logic
 
-## 7.3 Solution Architecture
+## 7.3 Solution Architecture (Karim)
 
 ### 7.3.1 Technology Stack Decision
 
@@ -926,7 +925,7 @@ The final solution is implemented as a React Native application using Expo frame
 The architecture supports concurrent active trips, multiple guardian relationships per user, and real-time updates to thousands of connected clients through efficient channel-based communication patterns. Data persistence follows ACID principles ensuring consistency of safety-critical information while automatic archival processes maintain privacy compliance.
   
 
-## 9. Solution Validation 📍
+## 9. Solution Validation 📍 (Florian)
 
 > **Quick overview:**  
 > This chapter validates (1) the *problem* (perceived insecurity) and (2) whether Halo’s *solution logic* matches real user behavior and existing market signals.
@@ -1085,7 +1084,7 @@ Marketing costs are high, especially during early growth phases. Campus marketin
 Operational and support costs include customer service, internal coordination, and general business operations. The financial overview in the slides indicates rising costs alongside increasing revenue, with a break-even point expected as the user base grows. This reflects a typical digital startup cost structure with high initial investment and improving margins over time.
 
 
-## 11. Financial Plan (Profit & Loss) 📊
+## 11. Financial Plan (Profit & Loss) 📊 (Florian)
 
 > **Goal:** Provide a transparent and realistic overview of Halo’s financial logic — how the business model translates into **revenue**, **costs**, and **long-term viability**.
 
