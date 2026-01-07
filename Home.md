@@ -318,8 +318,7 @@ is reflected in the core features of the app.
 
 Future validation is planned through a **structured beta phase**, allowing observation of real-world usage and a gradual transition from qualitative exploration to more structured validation methods. 
 
-## 5. 📊 Market Analysis  
-*(Owner: Yannik)*
+## 5. 📊 Market Analysis (Yannik)
 
 This section explains **who Halo is built for**, **how big the opportunity is**, and **how we derived our market numbers** using a transparent TAM–SAM–SOM approach.
 
@@ -1086,11 +1085,72 @@ Marketing costs are high, especially during early growth phases. Campus marketin
 Operational and support costs include customer service, internal coordination, and general business operations. The financial overview in the slides indicates rising costs alongside increasing revenue, with a break-even point expected as the user base grows. This reflects a typical digital startup cost structure with high initial investment and improving margins over time.
 
 
-## 11. Finanzplan (Profit & Loss) (Florian)
-- Umsatzprognose  
-- Kosten  
-- Gewinn- / Verlustrechnung  
-- Wirtschaftlichkeit  
+## 11. Financial Plan (Profit & Loss) 📊
+
+> **Goal:** Provide a transparent and realistic overview of Halo’s financial logic — how the business model translates into **revenue**, **costs**, and **long-term viability**.
+
+---
+
+### 11.1 Purpose of the Financial Plan
+
+The financial plan provides an overview of the **economic logic and scalability** of the Halo concept. As an academic project, the purpose of the financial model is **not** to predict exact financial outcomes, but to illustrate how the business model translates into **revenues, costs, and long-term viability**.
+
+The Profit & Loss model is based on **conservative assumptions** and reflects a typical early-stage digital startup development.
+
+---
+
+### 11.2 Revenue Logic and Assumptions
+
+Halo operates on a **subscription-based revenue model**. Revenue is generated through **monthly, yearly, and family subscription plans**, as presented in the business model.
+
+Revenue growth in the financial plan is primarily driven by the **increase in active users over time**. The model assumes **gradual user adoption during the initial phase**, followed by **accelerated growth** as the product matures and awareness increases.
+
+The financial projections are based on **consistent pricing** and do not assume additional revenue streams beyond subscriptions.
+
+**Revenue Driver (simplified)**  
+| Driver | What increases revenue? |
+|---|---|
+| Active users | More people using Halo |
+| Subscription conversion | More users upgrading to paid plans |
+| Retention | Users staying subscribed over time |
+
+---
+
+### 11.3 Cost Structure
+
+The cost structure reflects the main cost drivers of a digital safety application. The largest cost components are related to **marketing and user acquisition**, **product development**, and **operational expenses**.
+
+Marketing costs are highest during early growth phases, reflecting the need to build awareness and acquire users. Product and technology costs include development, maintenance, and future feature expansion. Operational costs cover general business activities and support functions.
+
+This structure aligns with typical cost patterns of early-stage digital platforms.
+
+**Main Cost Blocks (overview)**  
+| Cost Block | What’s included? |
+|---|---|
+| Marketing & user acquisition | Campus marketing, social media campaigns, referral incentives |
+| Product & technology | Development, maintenance, feature expansion |
+| Operations | Support functions, coordination, general business activities |
+
+---
+
+### 11.4 Financial Development and Break-Even
+
+The financial plan indicates an **initial loss phase**, which is characteristic for startups investing in product development and user acquisition. As user growth accelerates, **revenues increase at a faster rate than costs**.
+
+Based on the assumptions in the P&L model, the financial development approaches **break-even** as the user base scales. This demonstrates the potential for economic sustainability once fixed costs are covered and marginal revenue increases.
+
+**Interpretation (short):**
+- Early stage: **invest first** (product + acquisition)
+- Growth stage: **revenue scales faster** than costs
+- Later stage: move toward **break-even** and sustainability
+
+---
+
+### 11.5 Summary and Interpretation
+
+Overall, the financial plan illustrates that Halo follows a **scalable and subscription-driven business logic**. While early losses are expected, the model shows a **clear path toward financial sustainability** under realistic assumptions.
+
+The P&L model supports the viability of the concept and provides a transparent framework for further financial refinement during future development stages.
 
 ## 12. Team (Yannik)
 ### Meet the Founding Team 
