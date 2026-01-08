@@ -5,9 +5,59 @@
 
 
 ## 1. Executive Summary (Florian)
-- Kurze Zusammenfassung des gesamten Projekts  
-- Problem, Lösung, Markt, Ergebnis  
-- *(max. 1 Seite)*
+Halo is a proactive mobile safety application that supports people in everyday urban situations where they *feel* unsafe — even if a city is statistically considered safe. The project focuses on the gap between **objective safety** (infrastructure, police presence, crime data) and **subjective insecurity**, which strongly influences behavior, freedom of movement, and quality of life.
+
+---
+
+### Problem (What we observed)
+Many urban residents — especially **women and young people** — experience insecurity in routine situations such as:
+- walking home alone at night
+- commuting early/late
+- waiting at public transport stops
+- moving through unfamiliar or poorly lit areas
+
+A key issue is that most existing safety solutions are **reactive**: they only help once a user already feels threatened and require **manual activation in stressful moments**. In real life, fear, uncertainty, or distraction can make this manual “triggering” unrealistic.
+
+---
+
+### Solution (What Halo does differently)
+Halo consolidates multiple safety mechanisms into **one configurable app** and shifts the user’s role from *actively requesting help* to *passively confirming safety*.
+
+Core solution logic:
+- Users start a **trip-based safety session** (instead of permanent tracking).
+- Halo sends **automated check-ins**.
+- If the user does not respond in time, Halo **automatically escalates** and informs selected **guardians**.
+- Users can choose different safety modes (e.g., silent / interval / continuous) and decide how much monitoring fits their situation.
+
+This approach directly addresses a validated real-world coping strategy: many people already call someone while walking home for reassurance — not because the person can intervene immediately, but because *someone is aware*. Halo systematizes this reassurance into a scalable digital system.
+
+---
+
+### Validation (Why we believe it works)
+Halo’s concept was validated through:
+- qualitative, exploratory research focused on **perception, emotions, and behavior**
+- interviews showing recurring patterns (fear before danger, isolation, “calling someone” behavior)
+- prototype-based discussions confirming that automation is perceived as **relieving** rather than intrusive
+- market signals indicating acceptance of safety apps and location-sharing solutions
+
+---
+
+### Market Opportunity (What the numbers show)
+Halo targets **women aged 15–50 living in urban areas in Germany**, with an initial focus on students and young professionals.
+
+Market sizing was derived transparently via TAM–SAM–SOM:
+- **TAM:** ~8.0M women with regular feelings of insecurity in urban areas  
+- **SAM:** ~6.1–6.5M tech-affine women likely to use a safety app  
+- **SOM (early phase):** ~155k–310k realistic early users from reachable student/young urban segments
+
+Business model:
+- subscription-based pricing: **€4.99/month**, **€49.99/year**, **Family plan €89.99/year**
+- first-year revenue potential (based on conservative adoption + paid conversion assumptions): **~€0.8M–€1.8M**
+
+---
+
+### Result (What we achieved in this project)
+The project delivers a clear problem–solution fit: Halo addresses perceived urban insecurity with a **proactive, automated, and configurable** safety workflow. The concept is supported by qualitative validation, competitor benchmarking, and a realistic subscription-driven market opportunity, providing a strong foundation for structured beta testing and growth.
 
 ## 2. Introduction 📌 (Florian)
 ### 2.1 Background and Context
@@ -1077,6 +1127,9 @@ Operational and support costs include customer service, internal coordination, a
 
 > **Goal:** Provide a transparent and realistic overview of Halo’s financial logic — how the business model translates into **revenue**, **costs**, and **long-term viability**.
 
+[PL_2025.xlsx](https://github.com/user-attachments/files/24494242/PL_2025.xlsx)
+
+
 ---
 
 ### 11.1 Purpose of the Financial Plan
@@ -1177,8 +1230,52 @@ Augustin is responsible for market analysis and competitor research. He evaluate
 
 **Team Strength:**  
 By combining technology, business, design, and market research, the team is able to develop a user-focused product with a clear business perspective and strong market positioning.
-## 13. Fazit & Reflexion (Reflection)
-- Zusammenfassung der Ergebnisse  
-- Lernerfahrungen  
-- Herausforderungen  
-- Verbesserungspotenzial  
+
+## 13. Conclusion & Reflection
+This chapter summarizes what was achieved in the Halo project, what we learned along the way, which challenges shaped the outcome, and where the solution can be improved in future iterations.
+
+---
+
+### Summary of Results
+
+Halo was developed to address a real and recurring everyday problem: the gap between **objective urban safety** and **subjective feelings of insecurity**, especially among women and young people in cities. The project showed that insecurity is often not tied to an immediate incident, but to situations where people feel **alone, exposed, and lacking control**.
+
+The key outcome is a clear concept for a safety app that combines existing mechanisms into one system — but with a crucial shift in logic: Halo is designed to be **proactive and automated**, reducing the need for manual activation during stressful moments. Instead of forcing users to trigger help, Halo focuses on **automated check-ins** and a structured escalation process that informs trusted guardians if a user does not respond.
+
+In addition, the project produced a transparent market sizing approach and a subscription-based business logic. Overall, Halo demonstrates a coherent problem–solution fit supported by qualitative insights and competitor benchmarking.
+
+---
+
+### Key Learning Outcomes
+
+A central learning was that “safety” in cities is not only a technical or statistical topic, but strongly shaped by **emotions and perception**. This changed how the team approached solution design: rather than optimizing for emergency response only, the focus moved toward **reassurance and prevention**.
+
+Another major learning was the value of a **qualitative and exploratory methodology** in early-stage product development. Interviews helped uncover patterns that would likely remain hidden in purely quantitative surveys, especially behavioral coping strategies such as calling someone while walking home.
+
+From a product perspective, the team learned that differentiation in a crowded market requires more than adding features. The strongest differentiation for Halo is the **workflow and user experience**: trip-based protection, configurable safety modes, and automatic escalation instead of constant tracking or purely reactive panic functions.
+
+---
+
+### Challenges Encountered
+
+One major challenge was balancing **automation and user control**. A safety solution must reduce friction, but too much automation can feel intrusive. Designing check-ins, escalation timing, and notification logic required careful trade-offs between reliability, user autonomy, and false alarms.
+
+Another challenge was creating a convincing market sizing and monetization narrative while staying realistic. For an academic project, it was important to communicate the business potential without overstating certainty, especially regarding adoption and conversion assumptions.
+
+Finally, the project faced typical constraints of early-stage development: limited time, limited validation sample size, and technical complexity around background tracking, notifications, and cross-platform reliability.
+
+---
+
+### Improvement Potential and Next Steps
+
+The project also revealed clear areas for improvement. The most important next step is a structured **beta phase** with real-world usage testing to validate long-term behavior, retention, and the acceptance of automated escalation. This includes testing how users react to check-in frequency, how guardians respond to alerts, and how false positives can be reduced.
+
+On the product side, further refinement is needed in personalization and situational flexibility — ensuring that Halo feels supportive, not stressful. Long-term improvements could include smarter context awareness, better guardian dashboards, and optional community-based features once a user base exists.
+
+From a business perspective, future work should include deeper monetization validation (trial-to-paid conversion, pricing acceptance, and plan preference) and exploration of partnerships, especially with universities.
+
+---
+
+### Concluding Reflection
+
+Overall, the Halo project demonstrated that perceived insecurity is a meaningful problem with behavioral impact, and that a proactive, automated approach can close an important gap left by many existing safety tools. The project created a strong conceptual foundation, but real-world testing and iteration will be essential to transform Halo from a validated concept into a scalable, trustworthy product. 
