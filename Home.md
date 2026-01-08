@@ -435,86 +435,75 @@ Halo is planned as a **subscription model**, aligned to competitor pricing and t
 
 ---
 
-## 6. Wettbewerbsanalyse 🧭 (Competitor Analysis) (Augustin)
+## 6. Competitor Analysis
 
-To position Halo within the existing safety app landscape, we compare key competitors using a two-dimensional framework. The analysis focuses on (1) how **proactive vs. reactive** a solution is and (2) how **manual vs. automatic** its safety mechanism works in real life.
+One of the major risks identified during the development of Halo was the possibility of becoming just another safety app in an already crowded market. The personal safety domain is characterized by a high number of solutions that often overlap in functionality, which increases the risk of limited differentiation and low long-term user adoption. This competitor analysis therefore aims not only to map existing solutions, but also to critically assess where Halo provides distinct value beyond existing offerings.
 
-This makes the core market gap visible: many tools are either **reactive** (help only after a user triggers something) or **manual** (require continuous user attention). Halo targets the space where safety support is both **proactive** and **automatic**.
+This section analyses the competitive landscape of personal safety and “walk-home” applications in order to position Halo within the existing market. The focus lies on direct and indirect competitors that address similar user needs such as feeling unsafe when moving alone, loss of control, isolation, and the predominance of reactive safety systems. The analysis compares core functionalities, strengths, weaknesses, and derives a clear differentiation for Halo.
 
----
+### 6.1 Competitive Landscape Overview
 
-### 6.1 Framework (How we compare competitors)
+The market for personal safety apps can be broadly divided into four categories:
 
-<img width="960" height="540" alt="Bildschirmfoto 2026-01-07 um 17 59 20" src="https://github.com/user-attachments/assets/683583fc-f81c-43cf-b22e-1a073956deb8" />
+1. **Emergency-focused safety apps** that prioritize rapid SOS activation and, in some cases, connection to professional emergency services.  
+2. **Location-sharing and family safety apps** that emphasize continuous tracking and group monitoring.  
+3. **Walk-home and peer-based safety apps** that focus on temporary trip monitoring and trusted contacts.  
+4. **Platform-level safety features** integrated directly into mobile operating systems.
 
+Halo operates primarily at the intersection of categories (2) and (3), with a strong emphasis on trip-based safety, configurable check-ins, and privacy-conscious design.
 
-The competitor matrix uses two axes:
+### 6.2 Main Competitors
 
-**Reactive → Proactive (horizontal)**
-- **Reactive:** the app becomes relevant mainly *after* the user triggers an action or an incident occurs.  
-- **Proactive:** the app supports the user *before or during* potentially unsafe situations.
+The most relevant competitors for Halo are the following:
 
-**Manual → Automatic (vertical)**
-- **Manual:** safety features must be actively started/triggered by the user.  
-- **Automatic:** safety mechanisms run in the background with minimal user effort.
+- **Noonlight**  
+  Noonlight is a well-known safety app centered on emergency response. Its core interaction pattern relies on a panic button mechanism that triggers alerts to emergency services if the user fails to confirm safety. The app is widely recognized for its simplicity and reliability in acute emergency situations.
 
----
+- **Life360**  
+  Life360 is a large-scale family and group safety platform focused on continuous location sharing. It offers features such as real-time tracking, location history, and additional safety tools depending on subscription level. It is one of the most established players in the market.
 
-### 6.2 Competitors in our matrix (and why they are placed there)
+- **bSafe**  
+  bSafe provides a broad set of personal safety features, including SOS alerts, live location sharing, and various auxiliary functions. It positions itself as a comprehensive personal safety toolkit.
 
-#### Noonlight  
-**Position in matrix:** more *automatic* than most, still mainly *reactive*  
-Noonlight is strong in emergency escalation and fast response. However, the underlying logic is still primarily incident-driven (reactive): it is designed to act once risk is detected/declared, rather than continuously preventing or reassuring in everyday urban situations.
+- **SafeNow**  
+  SafeNow focuses on fast, low-threshold alarm activation, often in collaboration with institutions or defined “safe zones” such as campuses or events. It is particularly relevant in the European and German-speaking context.
 
-#### bSafe  
-**Position in matrix:** *manual* and mostly *reactive*  
-bSafe offers classic safety functions such as alerts, location sharing, and emergency triggers. Its effectiveness depends on the user actively using the app in the moment, which places it in the manual/reactive area.
+- **KommGutHeim**  
+  KommGutHeim is a German walk-home safety app that allows users to share their live location with trusted contacts during a trip and confirm safe arrival. The app places strong emphasis on simplicity and data protection.
 
-#### Apple Check-In  
-**Position in matrix:** *manual* and mostly *reactive*  
-Apple Check-In is a useful “did you arrive?” feature in the Apple ecosystem, but it is event-based and requires users to start a check-in. It is not designed as a dedicated urban safety product and provides limited proactive support.
+- **Hollie Guard**  
+  Hollie Guard is a personal safety app that combines alarm activation with the possibility of recording evidence (such as audio or video) during an incident. It is especially prominent in the UK.
 
-#### SafeNow  
-**Position in matrix:** *manual* and *reactive*  
-SafeNow is centered around a panic-button style interaction. The system provides value once the user triggers it, but it does not reduce the need for manual activation in everyday situations.
+- **Apple Check In**  
+  Apple Check In is a built-in iOS feature that allows users to notify contacts when they arrive safely at a destination. While not a standalone product, it acts as a strong substitute for basic safety use cases among iPhone users.
 
-#### KommGutHeim  
-**Position in matrix:** *proactive* intent, still *manual* execution  
-KommGutHeim supports the idea of getting home safely by sharing a route/arrival expectation. While the purpose is proactive, it typically relies on manual setup and repeated user interaction, which limits “always-on” safety support.
+### 6.3 Comparison of Strengths and Weaknesses
 
-#### Life360  
-**Position in matrix:** more *proactive* than reactive, partially *automatic*  
-Life360 is primarily a location-sharing/family coordination app. It can feel proactive because it increases transparency and awareness, but its core value is tracking rather than personalized urban safety prevention. It is not optimized for emotional reassurance or automatic safety escalation based on missing check-ins.
+The following table summarizes the main strengths and weaknesses of key competitors in comparison to Halo:
 
----
+| Competitor      | Core Strengths                                   | Main Limitations in Comparison to Halo |
+|-----------------|--------------------------------------------------|----------------------------------------|
+| Noonlight       | Reliable SOS logic, professional emergency focus | Primarily reactive, limited trip-based monitoring |
+| Life360         | Comprehensive feature set, large user base       | Continuous tracking, privacy concerns, less calming user experience |
+| bSafe           | Feature-rich personal safety toolkit             | Potentially complex UX, less structured safety process |
+| SafeNow         | Fast alarm activation, institutional partnerships| Focus on alarm events rather than ongoing trip safety |
+| KommGutHeim     | Clear walk-home use case, strong privacy framing  | Limited configurability and escalation logic |
+| Hollie Guard    | Evidence recording, alternative alarm triggers   | Less focus on preventive, continuous safety |
+| Apple Check In  | Seamless OS integration, no extra app required   | Very limited configurability and safety depth |
 
-### 6.3 Halo positioning (why we are top-right)
+Overall, many existing solutions either focus on **reactive emergency handling** or on **permanent location tracking**. Few competitors provide a structured, configurable safety process that accompanies the user throughout an entire trip.
 
-**Halo is positioned as proactive and automatic.**  
-Our differentiation is that users do not need to actively trigger help in stressful moments. Halo focuses on the gap between objective city safety and subjective feelings of insecurity by providing continuous, low-effort support.
+### 6.4 Differentiation of Halo
 
-Key elements behind our positioning:
-- **Automatic escalation logic:** the system escalates if the user does not check in within the selected interval.
-- **Proactive reassurance:** users feel accompanied on everyday routes (e.g., walking home at night), not only during emergencies.
-- **Low user effort:** instead of requiring a panic-button action, the default behavior is “safe unless something goes wrong.”
+Halo differentiates itself from existing solutions through a combination of functional, experiential, and ethical design choices.
 
----
+First, Halo treats personal safety as a **process rather than a single emergency action**. Users actively start a trip, optionally define a destination, and are accompanied through configurable check-ins. Missed check-ins trigger a clearly defined escalation logic, moving from reminders to notifications and, if necessary, emergency contact alerts. This approach directly addresses the problem of reactive systems by introducing preventive and continuous support.
 
-### 6.4 Competitive advantage summary
+Second, Halo offers **configurable safety modes** (Silent, Interval, Continuous), allowing users to adapt the level of monitoring to their personal comfort and context. This flexibility is largely absent in competitor solutions, which often enforce either constant tracking or minimal interaction.
 
-| Dimension | Typical safety apps | Halo |
-|---|---|---|
-| User effort | High (manual triggering) | Low (automatic logic) |
-| Main mode | Reactive emergency response | Proactive prevention & reassurance |
-| Trigger moment | After/during incident | Before incident via monitoring/check-ins |
-| Everyday usability | Limited | High |
-| Emotional reassurance | Often not addressed | Core product benefit |
+Third, Halo emphasizes a **guardian network** built on trusted contacts rather than anonymous responders or permanent group tracking. Guardians gain visibility into active trips without accessing unnecessary historical data, reinforcing a sense of control and social support without surveillance.
 
----
-
-### 6.5 Conclusion
-
-The competitor landscape shows many reactive and manual tools, plus a few general-purpose tracking solutions. Halo targets the under-served segment where safety support is **automatic and proactive**, reducing user effort and increasing real-world usefulness in everyday urban situations.  
+Finally, Halo follows a **privacy-first approach**. Trip data is only collected when a trip is active and is automatically deleted after a defined period. In contrast to competitors that rely on long-term location histories or always-on tracking, Halo aims to minimize data retention and reduce the psychological burden associated with constant monitoring.
 
 # 7. Solution Development (Karim)
 
